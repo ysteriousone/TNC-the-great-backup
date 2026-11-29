@@ -78,6 +78,204 @@ focus_tree = {
 	}
 	
 	focus = {
+		id = RKA_But_all_is_not_well
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 6
+		y = 2
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+    NOT = {
+	country_exists = SAF
+	 }
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+    prerequisite = {
+	focus = RKA_Hitlers_Wild_Ride
+	 }
+		completion_reward = {
+		}
+	}
+	
+	focus = {
+		id = RKA_Confrontation_at_Dar_es_Salam
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 6
+		y = 3
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+    NOT = {
+	country_exists = SAF
+	 }
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+    prerequisite = {
+	focus = RKA_But_all_is_not_well
+	 }
+		completion_reward = {
+	country_event = {
+		id = rka.3
+		 }
+		}
+	}
+	
+	focus = {
+		id = RKA_Rise_of_Evil
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 0
+		y = 4
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+    NOT = {
+	country_exists = SAF
+	 }
+	 always = no
+		}
+		
+	mutually_exclusive = {
+	focus = RKA_Lighting_up_the_Dark_Continent
+	 }
+	mutually_exclusive = {
+	focus = RKA_Teufelslied
+	 }		
+	 
+	 bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+    prerequisite = {
+	focus = RKA_Confrontation_at_Dar_es_Salam
+	 }
+		completion_reward = {
+		}
+	}
+	
+	focus = {
+		id = RKA_Lighting_up_the_Dark_Continent
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 6
+		y = 4
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+    NOT = {
+	country_exists = SAF
+	 }
+	 has_government = neutrality
+		}
+	mutually_exclusive = {
+	focus = RKA_Rise_of_Evil
+	 }
+	 
+		mutually_exclusive = {
+	focus = RKA_Teufelslied
+	 }
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+    prerequisite = {
+	focus = RKA_Confrontation_at_Dar_es_Salam
+	 }
+		completion_reward = {
+		}
+	}
+	
+	focus = {
+		id = RKA_Teufelslied
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 12
+		y = 4
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+    NOT = {
+	country_exists = SAF
+	 }
+	 has_government = burgundian_ideas
+		}
+		
+	mutually_exclusive = {
+	focus = RKA_Rise_of_Evil
+	 }
+	 
+	mutually_exclusive = {
+	focus = RKA_Lighting_up_the_Dark_Continent
+	 }
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+    prerequisite = {
+	focus = RKA_Confrontation_at_Dar_es_Salam
+	 }
+		completion_reward = {
+		}
+	}
+	
+	focus = {
 		id = RKA_The_Industry_to_Reclaim_a_Reich
 		icon = GFX_focus_GER_realize_mittelafrika
 		x = 15
@@ -104,6 +302,7 @@ focus_tree = {
 		
 
 		completion_reward = {
+
 		}
 	}
 	
@@ -234,6 +433,40 @@ focus_tree = {
 		completion_reward = {
 		}
 	}
+	
+	focus = {
+		id = RKA_Fate_of_African_loyalists
+		icon = GFX_RKA_homefront
+		x = 27
+		y = 3
+
+		cost = 2
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+    has_war_with = SAF
+		}
+
+		bypass = {
+
+		}
+		
+	prerequisite = {
+	focus = RKA_All_Sons_of_The_Reich
+	 }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+
+		completion_reward = {
+		}
+	}
 	focus = {
 		id = RKA_The_Southern_Front
 		icon = GFX_focus_GER_realize_mittelafrika
@@ -302,10 +535,44 @@ focus_tree = {
 	}
 	
 	focus = {
+		id = RKA_Afrikaner_Volksarmee
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 31
+		y = 4
+
+		cost = 2
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+    has_war_with = SAF
+		}
+
+		bypass = {
+
+		}
+		
+	prerequisite = {
+	focus = RKA_Find_A_Weakness
+	 }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+
+		completion_reward = {
+		}
+	}
+	
+	focus = {
 		id = RKA_Pretoria_Blitz
 		icon = GFX_focus_GER_realize_mittelafrika
-		x = 32
-		y = 0
+		x = 29
+		y = 3
 
 		cost = 2
 
@@ -323,6 +590,80 @@ focus_tree = {
 		
 	prerequisite = {
 	focus = RKA_The_Southern_Front
+	 }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+
+		completion_reward = {
+		}
+	}
+	
+	focus = {
+		id = RKA_March_to_Durban
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 29
+		y = 4
+
+		cost = 2
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+    has_war_with = SAF
+		}
+
+		bypass = {
+
+		}
+		
+	prerequisite = {
+	focus = RKA_Pretoria_Blitz
+	 }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+
+		completion_reward = {
+		}
+	}
+	
+	focus = {
+		id = RKA_Peace_at_Last
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 30
+		y = 5
+
+		cost = 2
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+    NOT = {
+	country_exists = SAF
+	 }
+		}
+
+		bypass = {
+
+		}
+		
+	prerequisite = {
+	focus = RKA_March_to_Durban
+	 }
+	 
+	prerequisite = {
+	focus = RKA_Afrikaner_Volksarmee
 	 }
 
 		cancel_if_invalid = yes
@@ -357,6 +698,142 @@ focus_tree = {
 		
 	prerequisite = {
 	focus = RKA_The_Battle_With_Africa
+	 }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+
+		completion_reward = {
+		}
+	}
+	
+	focus = {
+		id = RKA_Open_up_refuge_posts
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 33
+		y = 2
+
+		cost = 2
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+    has_war_with = SAF
+		}
+
+		bypass = {
+
+		}
+		
+	prerequisite = {
+	focus = RKA_The_Manpower_Problem
+	 }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+
+		completion_reward = {
+		}
+	}
+	
+	focus = {
+		id = RKA_Grant_rights_to_Coglomorates
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 33
+		y = 3
+
+		cost = 2
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+    has_war_with = SAF
+		}
+
+		bypass = {
+
+		}
+		
+	prerequisite = {
+	focus = RKA_Open_up_refuge_posts
+	 }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+
+		completion_reward = {
+		}
+	}
+	
+	focus = {
+		id = RKA_Restore_the_Askari
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 35
+		y = 2
+
+		cost = 2
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+    has_war_with = SAF
+		}
+
+		bypass = {
+
+		}
+		
+	prerequisite = {
+	focus = RKA_The_Manpower_Problem
+	 }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+
+		completion_reward = {
+		}
+	}
+	
+	focus = {
+		id = RKA_Pass_law_of_Native_recruitment
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 35
+		y = 3
+
+		cost = 2
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+    has_war_with = SAF
+		}
+
+		bypass = {
+
+		}
+		
+	prerequisite = {
+	focus = RKA_Restore_the_Askari
 	 }
 
 		cancel_if_invalid = yes

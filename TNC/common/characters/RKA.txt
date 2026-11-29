@@ -116,6 +116,34 @@ characters = {
 			
 		}
 	}
+	
+	
+	RKA_Erwin_Rommel = {
+		name = "Erwin Rommel"
+		portraits = {
+			army = {
+				small = GFX_portrait_RKA_Erwin_Rommel
+				large = GFX_portrait_RKA_Erwin_Rommel
+			}
+		}
+
+		field_marshal = {
+			traits = {  logistics_wizard }
+			skill = 8
+			attack_skill = 9
+			defense_skill = 9
+			planning_skill = 9
+			logistics_skill = 9
+			legacy_id = 0
+		}
+		portraits = {
+			civilian = {
+				large = GFX_portrait_RKA_Erwin_Rommel
+				small = GFX_portrait_RKA_Erwin_Rommel 
+			}
+			
+		}
+	}
 
 
 

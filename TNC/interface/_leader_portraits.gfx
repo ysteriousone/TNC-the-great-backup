@@ -42,7 +42,12 @@ spriteTypes = {
 		spriteType = {
 		name = "GFX_portrait_RKA_Von_Epp"
 		texturefile = "gfx/leaders/RKA/Von_Epp.dds"
-	}	
+	}
+
+		spriteType = {
+		name = "GFX_portrait_RKA_Erwin_Rommel"
+		texturefile = "gfx/leaders/RKA/Erwin_Rommel.dds"
+	}		
 	
 	### KOM
 	

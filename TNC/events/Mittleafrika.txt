@@ -74,6 +74,7 @@ add_popularity = {
 			}
 
 }
+ }
   
 # How to civillize Tanzania
 country_event = {
@@ -86,11 +87,14 @@ country_event = {
     is_triggered_only = yes 
 	option = { # The usual technique
 		name = hitler.1.a  
-	546 = {
-	add_manpower = -600000
-	remove_core_of = TZN
-	add_core_of = RKA
-	 }
+ every_state = {
+ limit = {
+ is_core_of = TZN
+  }
+  add_core_of = RKA
+  remove_core_of = TZN
+  add_manpower = -6000000
+   }
 	 
 add_popularity = {
 				ideology = burgundian_ideas
@@ -107,9 +111,12 @@ add_popularity = {
 
 option = { # Take it slow
 		name = hitler.1.b  
-	546 = {
-	add_core_of = RKA
-	 }
+ every_state = {
+ limit = {
+ is_core_of = TZN
+  }
+  add_core_of = RKA
+   }
 	 
 	add_popularity = {
 				ideology = democratic
@@ -120,7 +127,10 @@ option = { # Take it slow
 
 option = { # The old ways
 		name = hitler.1.c  
-	546 = {
+	 every_state = {
+ limit = {
+ is_core_of = TZN
+  }
 	add_manpower = -500000
 	add_manpower = 60000
 	 }
@@ -144,8 +154,27 @@ country_event = {
 
 	fire_only_once = yes
     is_triggered_only = yes 
-	option = { # HOLY TNO BROO
+	option = { # Win the War
 		name = hitler.2.a  
+	RKA = {
+	transfer_state = 775
+	 }
+		add_popularity = {
+				ideology = fascism
+				popularity = 0.09
+			}
+
+}
+
+	option = { # Lose the War
+		name = hitler.2.b  
+	NFA = {
+	transfer_state = 774
+	 }
+		add_popularity = {
+				ideology = fascism
+				popularity = -0.09
+			}
 
 }
 
@@ -167,10 +196,140 @@ country_event = {
    release = KAT
    release = BRD
    release = RWA
+   release = RCG
+   release = CHA
+   release = CAR
+   release = CAB
+   ANG = {
+   transfer_state = 891
+   transfer_state = 892
+    }
+  MPL = {
+  transfer_state = 1158
+   }
+  FRI = {
+  transfer_state = 1154
+   }
+  GHO = {
+  transfer_state = 770
+   }
+   STR = {
+   transfer_state = 1156
+    }
+ ENG = {
+ transfer_state = 548
+  }
+  
+ SIM = {
+ transfer_state = 890
+ transfer_state = 718
+  }
+ 
+   CAB = {
+   transfer_state = 1157
+   transfer_state = 540
+    }
   MAD = {
   release = ISR
+  transfer_state = 1147
    }
+  COG = {
+  transfer_state = 888
+  transfer_state = 295
+   }
+   RCG = {
+   transfer_state = 538
+    }
+ ZAM = {
+ transfer_state = 771
+  }
+  BAR = {
+  transfer_state = 981
+   }
+  ZZZ = {
+  transfer_state = 543
+   }
+  TZN = {
+  transfer_state = 546
+   }
+   
+  CMR = {
+  transfer_state = 1155
+   }
+  
  }
+
+}
+
+  }
+  
+  
+  # Sokoto gets deals with Germany
+country_event = {
+	id = rka.2
+	title = rka.2.t
+	desc = rka.2.d
+	picture = GFX_report_event_spain_civil_war_soldiers
+
+	fire_only_once = yes
+    is_triggered_only = yes 
+	option = { 
+		name = rka.2.a  
+		
+	SOK = {
+	add_manpower = 6000056
+	 }
+	RKA = {
+	add_manpower = -6000056
+	 }
+	 546 = {
+					create_unit = {
+						division = "name = \"German Volunteers\" division_template = \"Elite Infantry\" start_experience_factor = 1"
+						owner = SOK
+						count = 5
+					
+					}					
+				}
+	
+
+}
+
+  }
+  
+  
+   # Dar Es Salam confrontation
+country_event = {
+	id = rka.3
+	title = rka.3.t
+	desc = rka.3.d
+	picture = GFX_report_event_spain_civil_war_soldiers
+
+	fire_only_once = yes
+    is_triggered_only = yes 
+	option = { #Shock Troopers hold the line
+		name = rka.3.a  
+		complete_national_focus = RKA_Rise_of_Evil
+	
+
+}
+
+	option = { #Goring makes his move
+		name = rka.3.b
+		    set_politics = {
+			ruling_party = neutrality
+			elections_allowed = no
+		}
+	
+
+}
+
+	option = { #SS wins the battle
+		name = rka.3.c
+		    set_politics = {
+			ruling_party = burgundian_ideas
+			elections_allowed = no
+		}
+	
 
 }
 

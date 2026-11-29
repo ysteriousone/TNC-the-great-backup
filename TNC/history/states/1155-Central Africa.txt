@@ -1,0 +1,24 @@
+state={
+	id=1155
+	name="STATE_1155"
+	provinces={
+		1993 8078 9152 11012 12830 13211 
+	}
+	
+	state_category = wasteland
+	history={
+		owner = RKA
+		add_core_of = CAR
+		add_core_of = CMR
+		victory_points = {
+			12830 1
+		}
+		buildings = {
+			infrastructure = 1
+		}
+
+	}
+	manpower=2525423
+	buildings_max_level_factor=1
+	local_supplies=0
+}

@@ -1,6 +1,5 @@
 ﻿capital = 397 #Syktyvkar
 
-#oob = "KOM_1936"
 
 set_research_slots = 3
 
@@ -98,7 +97,15 @@ set_popularities = {
 	communism = 40
 }
 
-
-recruit_character = KOM_pavel_murashev
+	create_country_leader = {
+			name = "Radio Silence"
+			desc = ""
+			picture = Radio_Silence.dds		
+			expire = "1965.1.1"
+			ideology = marxism
+			traits = {
+				
+			}
+		}
 
 

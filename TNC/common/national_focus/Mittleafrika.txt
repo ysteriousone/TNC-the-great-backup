@@ -220,6 +220,11 @@ focus = {
 		
 
 		completion_reward = {
+		SOK = {
+		country_event = {
+		id = rka.2
+		 }
+		  }
 		}
 	}
 	focus = {
@@ -249,6 +254,11 @@ focus = {
 		
 
 		completion_reward = {
+	SOK = {
+	add_manpower = 5000
+	 }
+	 add_manpower = -5000
+	 
 		}
 	}
 	
@@ -308,6 +318,18 @@ focus = {
 		
 
 		completion_reward = {
+	774 = {
+	set_demilitarized_zone = yes
+	 }
+	775 = {
+	set_demilitarized_zone = yes
+	 }
+	RKA = {
+	country_event = {
+	id = hitler.2
+	days = 50
+	 }
+	  }
 		}
 	}
 	

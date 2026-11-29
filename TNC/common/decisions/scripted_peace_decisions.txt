@@ -243,7 +243,7 @@ Balkan_war_peace_cat = {
 	 }
 	RKA = {
 	country_event = {
-	id = ger_saf.2
+	id = rka_saf.2
 	days = 10
 	 }
 	  }

@@ -1,0 +1,25 @@
+state={
+	id=1158
+	name="STATE_1158"
+	provinces={
+		5158 7548 12981 13371 13373 
+	}
+	state_category = wasteland
+
+	history = {
+
+		owner = RKA
+		add_core_of = ANG
+
+		buildings = {
+			infrastructure = 1
+			8248 = {
+				naval_base = 1
+			}
+		}
+
+	}
+	manpower=341243
+	buildings_max_level_factor=1
+	local_supplies=0
+}

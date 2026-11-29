@@ -1,0 +1,26 @@
+state={
+	id=1156
+	name="STATE_1156"
+	provinces={
+		2176 4171 5180 8144 10932 
+	}
+	state_category = rural
+	resources={
+		rubber=2 # was: 2
+	}
+	history={
+		owner = RKA
+		buildings = {
+			infrastructure = 2
+			2196 = {
+				naval_base = 2
+
+			}
+
+		}
+			add_core_of = TZN
+	}
+	manpower=42334
+	buildings_max_level_factor=1
+	local_supplies=0
+}

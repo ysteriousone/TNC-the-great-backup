@@ -1,0 +1,36 @@
+state={
+	id=1157
+	name="STATE_1157"
+	provinces={
+		10968 12925 13365 
+	}
+	state_category = rural
+
+	history = {
+
+		owner = RKA
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			10968 = {
+				naval_base = 1
+				# Fort de Shinakasa
+				coastal_bunker = 2
+				bunker = 2
+			}
+		}
+		victory_points = {
+			12925 2 # Matadi
+		}
+
+		victory_points = {
+			13365 1 # Nkamba
+		}
+
+		add_core_of = COG
+
+	}
+	manpower=4213424	
+	buildings_max_level_factor=1
+	local_supplies=0
+}
