@@ -12,6 +12,16 @@ SpriteType = {
 	texturefile = "gfx/interface/goals/The_NSDAP_itself.dds"			
 	}
 	
+SpriteType = {
+	name = "GFX_RKA_all_sons_of_the_reich"
+	texturefile = "gfx/interface/goals/all_sons_of_reich.dds"			
+	}
+	
+SpriteType = {
+	name = "GFX_RKA_Teufelslied"
+	texturefile = "gfx/interface/goals/teufelslied.dds"			
+	}
+	
 	SpriteType = {
 	name = "GFX_GER_deny_SS"
 	texturefile = "gfx/interface/goals/Deny_SS.dds"			

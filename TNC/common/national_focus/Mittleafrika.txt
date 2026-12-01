@@ -160,6 +160,9 @@ focus = {
 		
 
 		completion_reward = {
+		add_state_claim = 773
+		add_state_claim = 900
+		 
 		}
 	}
 	
@@ -431,6 +434,9 @@ focus = {
 		target = BOT
 		autonomous_state = autonomy_puppet
 	}
+	BOT = {
+	load_oob = "BOT_SAW"
+	 }
 	every_state = {
 	limit = {
 	is_core_of = SAF
@@ -589,6 +595,15 @@ focus = {
 		
 
 		completion_reward = {
+546 = {
+					create_unit = {
+						division = "name = \"SS Divisions\" division_template = \"SS Divisions\" start_experience_factor = 1"
+						owner = RKA
+						count = 2
+					
+					}					
+				}
+
 		}
 	}
 	
@@ -621,6 +636,14 @@ focus = {
 
 		completion_reward = {
 	add_manpower = 4000
+		546 = {
+					create_unit = {
+						division = "name = \"Shock Troopers\" division_template = \"Shock Troopers\" start_experience_factor = 1"
+						owner = RKA
+						count = 2
+					
+					}					
+				}
 		}
 	}
 	

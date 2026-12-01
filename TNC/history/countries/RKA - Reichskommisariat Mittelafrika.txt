@@ -3,6 +3,8 @@ capital = 1089 # Dar-es-salam
 
 OOB = "RKA_1945"
 
+set_naval_oob = "RKA_1945_naval"
+
 set_stability = 0.4
 set_war_support = 0.7
 
@@ -204,6 +206,8 @@ recruit_character = RKA_Erwin_Rommel
 add_ideas = {
 	war_economy
 	extensive_conscription
+	RKA_in_the_centre_of_Darkness
+	RKA_Corporate_Playground
 }
 
 

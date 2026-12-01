@@ -61,7 +61,7 @@ Bring_Settlers_to_Africa = {
 	
 Civillizing_Mission_in_Tanzania = {
 		icon = generic_industry
-		cost = 560
+		cost = 430
 		fire_only_once = yes
 
 		visible = {
@@ -77,6 +77,53 @@ Civillizing_Mission_in_Tanzania = {
 	complete_effect = {
 	country_event = {
 	id = hitler.1
+	 }
+		}
+
+		ai_will_do = {
+			base = 2
+		}
+	}
+	
+Civillizing_Mission_in_Portugese_Lands = {
+		icon = generic_industry
+		cost = 900
+		fire_only_once = yes
+
+		visible = {
+			always = yes
+		}
+
+		available = {
+	544 = {
+	compliance > 70
+	 }
+	896 = {
+	compliance > 70
+	 }
+	 897 = {
+	compliance > 70
+	 }
+	 770 = {
+	compliance > 70
+	 }
+	 540 = {
+	compliance > 70
+	 }
+	 1158 = {
+	compliance > 70
+	 }
+	 891 = {
+	compliance > 70
+	 }
+	 892 = {
+	compliance > 70
+	 }
+		}
+		
+	complete_effect = {
+	country_event = {
+	id = hitler.3
 	 }
 		}
 
@@ -101,6 +148,40 @@ Civillizing_Mission_in_Tanzania = {
 		
 	        remove_effect = {
   add_manpower = 100000
+        }
+
+		available = {
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+	
+Invite_German_Companies = {
+		icon = generic_industry
+		cost = 500
+    days_remove = 365
+	days_re_enable = 365
+		visible = {
+			always = yes
+		}
+		
+        complete_effect = {
+            log = "Oh you love Cyberpunk dont you?"
+	  add_manpower = -10000
+        }
+		
+	        remove_effect = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+				}
+			}
+
         }
 
 		available = {

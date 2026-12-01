@@ -75,6 +75,89 @@ add_popularity = {
 
 }
  }
+ 
+ # How to civillize Angola-Mozambique
+country_event = {
+	id = hitler.3
+	title = hitler.3.t
+	desc = hitler.3.d
+	picture = GFX_report_event_spain_civil_war_soldiers
+
+	fire_only_once = yes
+    is_triggered_only = yes 
+	option = { # The usual technique
+		name = hitler.3.a  
+ every_state = {
+ limit = {
+ is_core_of = ANG
+  }
+  add_core_of = RKA
+  remove_core_of = ANG
+  add_manpower = -60000
+   }
+   
+  every_state = {
+ limit = {
+ is_core_of = MZB
+  }
+  add_core_of = RKA
+  remove_core_of = MZB
+  add_manpower = -60003
+   }
+	 
+add_popularity = {
+				ideology = burgundian_ideas
+				popularity = 0.09
+			}
+			
+add_popularity = {
+				ideology = fascism
+				popularity = 0.09
+			}
+	 
+
+}
+
+option = { # Take it slow
+		name = hitler.3.b  
+ every_state = {
+ limit = {
+ is_core_of = MZB
+  }
+  add_core_of = RKA
+   }
+	 
+	add_popularity = {
+				ideology = democratic
+				popularity = 0.09
+			}
+
+}
+
+option = { # The old ways
+		name = hitler.3.c  
+	 every_state = {
+ limit = {
+ is_core_of = ANG
+  }
+	add_manpower = -5000
+	add_manpower = 60000
+	 }
+	 every_state = {
+ limit = {
+ is_core_of = MZB
+  }
+	add_manpower = -5000
+	add_manpower = 60000
+	 }
+	add_popularity = {
+				ideology = neutrality
+				popularity = 0.09
+			}
+}
+
+  }
+
   
 # How to civillize Tanzania
 country_event = {
@@ -277,12 +360,12 @@ country_event = {
 		name = rka.2.a  
 		
 	SOK = {
-	add_manpower = 6000056
+	add_manpower = 6000
 	 }
 	RKA = {
-	add_manpower = -6000056
+	add_manpower = -6000
 	 }
-	 546 = {
+	 902 = {
 					create_unit = {
 						division = "name = \"German Volunteers\" division_template = \"Elite Infantry\" start_experience_factor = 1"
 						owner = SOK
@@ -330,6 +413,83 @@ country_event = {
 			elections_allowed = no
 		}
 	
+
+}
+
+  }
+  
+  # Dealing with Rebels
+country_event = {
+	id = rka.4
+	title = rka.4.t
+	desc = rka.4.d
+	picture = GFX_report_event_spain_civil_war_soldiers
+
+	fire_only_once = yes
+    is_triggered_only = yes 
+	option = { # Support Moderates
+		name = rka.4.a  
+
+}
+
+	option = { # Rat them out ( starts rebellions )
+		name = hitler.2.b  
+	
+
+}
+
+  }
+  
+   # Transfer of power
+country_event = {
+	id = rka.5
+	title = rka.5.t
+	desc = rka.5.d
+	picture = GFX_report_event_spain_civil_war_soldiers
+
+	fire_only_once = yes
+    is_triggered_only = yes 
+	option = { # Bundestaat Wholesome
+		name = rka.5.a  
+		
+	set_politics = {
+			ruling_party = democratic
+			elections_allowed = no
+		}	
+
+}
+
+  }
+  
+   # Coalition against Goring
+country_event = {
+	id = rka.6
+	title = rka.6.t
+	desc = rka.6.d
+	picture = GFX_report_event_spain_civil_war_soldiers
+
+	fire_only_once = yes
+    is_triggered_only = yes 
+	option = { #END RACISM!
+		name = rka.6.a  
+		
+			set_autonomy = {
+		target = BOT
+		autonomous_state = autonomy_free
+	}
+
+  MAD = {
+  transfer_state = 543
+   }
+	
+ BOT = {
+ declare_war_on = {
+ target = RKA
+ type = annex_everything
+  }
+ create_faction = "Pro-Apartheid Front"
+ add_to_faction = MAD
+   }
 
 }
 

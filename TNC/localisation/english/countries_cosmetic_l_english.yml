@@ -1,6 +1,4 @@
 ﻿l_english:
- FFR_West_Africa: "
-
 
  USA_Corcossa: "Imperial Dynasty of America"
  USA_Corcossa_DEF: "The Imperial Dynasty of America"
@@ -3642,6 +3640,13 @@
  CZE_great_moravia_democratic: "Federation of Moravian States"
  CZE_great_moravia_democratic_DEF: "the Federation of Moravian States"
  CZE_great_moravia_ADJ: "Moravian"
+ 
+ 
+ 
+
+ RKA_Bundestaat: "Federal State of Mittleafrika"
+ RKA_Bundestaat_DEF: "The Federal State of Mittleafrika"
+ RKA_Bundestaat_ADJ : "Mittleafrikan"
 
 
 
