@@ -31,3 +31,11 @@ Ties_with_Berlin_cat = {
     tag = RKA
 		}
 	}
+	
+Bundestaat_cat = {
+	icon = generic_political_actions
+	
+	allowed = {
+    tag = RKA
+		}
+	}

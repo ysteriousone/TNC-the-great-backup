@@ -404,6 +404,66 @@ focus_tree = {
 	}
 	
 	focus = {
+		id = RKA_Spirit_of_1848
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 1
+		y = 9
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	 has_government = democratic
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	prerequisite = {
+	focus = RKA_Fate_of_Segregation
+	 }
+		completion_reward = {
+		}
+	}
+	
+	focus = {
+		id = RKA_Germanys_last_hope
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 1
+		y = 10
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	 has_government = democratic
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	prerequisite = {
+	focus = RKA_Spirit_of_1848
+	 }
+		completion_reward = {
+		}
+	}
+	
+	focus = {
 		id = RKA_New_Askari
 		icon = GFX_focus_GER_realize_mittelafrika
 		x = 3
@@ -707,6 +767,61 @@ focus_tree = {
 	}
 	
 	focus = {
+		id = RKA_East_Africa_Campaign
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 2
+		y = 15
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	prerequisite = {
+	focus = RKA_Our_promised_land
+	 }
+		completion_reward = {
+start_border_war = {
+				change_state_after_war = yes
+			 	attacker = {
+			 		state = 546
+					num_provinces = 3
+			 		on_win = transfer_state = 905
+					on_lose = 
+			 	}	
+			 	defender = {
+			 		state = 905
+					num_provinces = 4
+				}
+			 }
+start_border_war = {
+				change_state_after_war = yes
+			 	attacker = {
+			 		state = 548
+					num_provinces = 3
+			 		on_win = transfer_state = 904
+					on_lose = 
+			 	}	
+			 	defender = {
+			 		state = 904
+					num_provinces = 4
+				}
+			 }
+		}
+	}
+	
+	focus = {
 		id = RKA_securing_friends
 		icon = GFX_focus_GER_realize_mittelafrika
 		x = 8
@@ -775,7 +890,7 @@ focus_tree = {
 	focus = {
 		id = RKA_Forge_our_own_Free_World
 		icon = GFX_focus_GER_realize_mittelafrika
-		x = 8
+		x = 6
 		y = 13
 
 		cost = 7
@@ -807,9 +922,42 @@ focus_tree = {
 	}
 	
 	focus = {
+		id = RKA_Our_word_from_Sokoto
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 7
+		y = 14
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	 NOT = {
+	 country_exists = CMR
+	  }
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	prerequisite = {
+	focus = RKA_Forge_our_own_Free_World
+	 }
+		completion_reward = {
+       add_to_faction = SOK
+		}
+	}
+	
+	focus = {
 		id = RKA_Teufelslied
 		icon = GFX_RKA_Teufelslied
-		x = 12
+		x = 10
 		y = 4
 
 		cost = 3

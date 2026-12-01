@@ -2,8 +2,8 @@ The_SS_in_Africa_cat = {
 
 	Bring_Shock_troopers = {
 		icon = generic_industry
-		cost = 10
-		days_re_enable = 40
+		cost = 100
+		days_re_enable = 100
 
 		visible = {
 			always = yes
@@ -41,8 +41,8 @@ The_SS_in_Africa_cat = {
 	
 	Import_Waffen_SS = {
 		icon = generic_industry
-		cost = 0
-		days_re_enable = 40
+		cost = 150
+		days_re_enable = 100
 
 		visible = {
 			always = yes

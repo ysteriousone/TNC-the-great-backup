@@ -1,5 +1,7 @@
 ﻿capital = 16
 
+country_event = { id = ffr.1 days = 1800 }
+
 
 OOB = "FFR_1945"
 
