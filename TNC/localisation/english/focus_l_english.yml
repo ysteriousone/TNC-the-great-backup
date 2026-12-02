@@ -49,7 +49,12 @@
  RKA_All_Sons_of_The_Reich: "All Sons of the Reich"
  RKA_All_Sons_of_The_Reich_desc: ""
  RKA_Teufelslied: "Teufelslied"
- RKA_Teufelslied_desc: ""
+ RKA_Teufelslied_desc: "The SS are in control now. Mittleafrika is saved, Germany is saved. Heia Safari!"
+ RKA_The_Industry_to_Reclaim_a_Reich: "The Industry to reclaim a Reich"
+ RKA_The_Industry_to_Reclaim_a_Reich_desc: "Even though our ambitions stretch farther than just African dominance and onto the liberation of the Fatherland, we don't have the industry actually needed to act on our fantasies now do we? As such, we should focus on building up a proper Economy."
+ RKA_Developing_the_Congo: "Develop the Congo"
+ RKA_Developing_the_Congo_desc: ""
+ 
  
  #NRRF
  
@@ -107,6 +112,12 @@ NATIONAL_FOCUS_NO_CURRENT_EFFECT: "This focus doesn't have any effects. things m
 ENG_Ireland_Force_tt: "§YWe will deal with the IRA through... interesting means§!"
 
 ENG_corcossa_castaigne_tt: "§YNew Decisions will unlock to§! §Rsearch for the Castaignes§!"
+
+Bundestaat_core_tt: "§YAllows decisions to core Africa outside of Mittleafrika§!"
+
+NATIONAL_FOCUS_MUTUALLY_EXCLUSIVE_TREE:0 "The branches are mutually exclusive."
+NATIONAL_FOCUS_EXCLUSIVE_INFO_DESC:0 "Mutually exclusive with"
+NATIONAL_FOCUS_EXCLUSIVE_INFO_ENTRY:0 "$FOCUS|Y$"
 
 
 

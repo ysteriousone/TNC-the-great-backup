@@ -1,0 +1,71 @@
+Bundestaat_cat = {
+
+	
+ Core_South_Africa = {
+		icon = generic_industry
+		cost = 0
+		fire_only_once = yes
+
+		visible = {
+			always = yes
+		has_completed_focus = RKA_Proclaim_the_Bundestaat
+		}
+	available = {
+	completed_focus = RKA_Proclaim_the_Bundestaat
+  controls_state = 681
+  controls_state = 719
+  controls_state = 275  
+ }
+complete_effect = {
+   every_state = {
+   limit = {
+   is_core_of = SAF
+    }
+  add_core_of = RKA
+   }
+  add_state_core = 542
+	}
+
+		available = {
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+	
+ Core_Somalia = {
+		icon = generic_industry
+		cost = 0
+		fire_only_once = yes
+
+		visible = {
+			always = yes
+		completed_focus = RKA_Proclaim_the_Bundestaat
+		}
+	available = {
+	has_completed_focus = RKA_Proclaim_the_Bundestaat
+  controls_state = 844
+  controls_state = 559
+  NOT = {
+  country_exists = SOM
+   }
+ }
+complete_effect = {
+   every_state = {
+   limit = {
+   is_core_of = SOM
+    }
+  add_core_of = RKA
+   }
+	}
+
+		available = {
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+
+}

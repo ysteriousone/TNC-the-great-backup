@@ -6,7 +6,7 @@ focus_tree = {
 		factor = 0
 		
 		modifier = {
-			add = 0
+			add = 10
 			tag = RKA
 		}
 	}
@@ -585,6 +585,7 @@ focus_tree = {
 		completion_reward = {
 	set_cosmetic_tag = RKA_Bundestaat
 	add_political_power = 1800
+	custom_effect_tooltip = Bundestaat_core_tt
 		}
 	}
 	
@@ -822,6 +823,42 @@ start_border_war = {
 	}
 	
 	focus = {
+		id = RKA_End_Somali_Piracy
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 1
+		y = 16
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+		NOT = {
+		country_exists = ETH
+		 }
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	prerequisite = {
+	focus = RKA_East_Africa_Campaign
+	 }
+		completion_reward = {
+    declare_war_on = {
+	target = SOM
+	 }
+	 
+		}
+	}
+	
+	focus = {
 		id = RKA_securing_friends
 		icon = GFX_focus_GER_realize_mittelafrika
 		x = 8
@@ -999,7 +1036,7 @@ start_border_war = {
 	
 	focus = {
 		id = RKA_The_Industry_to_Reclaim_a_Reich
-		icon = GFX_focus_GER_realize_mittelafrika
+		icon = GFX_focus_generic_industry_investment
 		x = 15
 		y = 0
 
@@ -1024,14 +1061,496 @@ start_border_war = {
 		
 
 		completion_reward = {
+				random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 3
+			}
 
 		}
 	}
 	
 	focus = {
+		id = RKA_Cut_off_Coglomorate_deals
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 1
+		y = 1
+
+		cost = 2
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+	mutually_exclusive = {
+	focus = RKA_extend_corporate_contracts
+	 }
+	relative_position_id = RKA_The_Industry_to_Reclaim_a_Reich
+	prerequisite = {
+	focus = RKA_The_Industry_to_Reclaim_a_Reich
+	 }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+
+		completion_reward = {
+		remove_ideas = {
+		RKA_Corporate_Playground
+		 }
+		add_ideas = {
+		RKA_Depolitcized_Corporations
+			}
+
+		}
+	}
+	
+	focus = {
+		id = RKA_extend_corporate_contracts
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -2
+		y = 0
+
+		cost = 2
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+	mutually_exclusive = {
+	focus = RKA_extend_corporate_contracts
+	 }
+	relative_position_id = RKA_Cut_off_Coglomorate_deals
+	prerequisite = {
+	focus = RKA_The_Industry_to_Reclaim_a_Reich
+	 }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+
+		completion_reward = {
+		remove_ideas = {
+		RKA_Corporate_Playground
+		 }
+		add_ideas = {
+		RKA_Cyberpunk_1945
+			}
+
+		}
+	}
+	
+	focus = {
+		id = RKA_Excavation_missions
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 0
+		y = 2
+
+		cost = 2
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+	relative_position_id = RKA_The_Industry_to_Reclaim_a_Reich
+	prerequisite = {
+	focus = RKA_Cut_off_Coglomorate_deals
+	focus = RKA_extend_corporate_contracts
+	 }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+
+		completion_reward = {
+					random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+
+		}
+	}
+	
+	focus = {
+		id = RKA_Madagaskar_Tire_Rush
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 2
+		y = 3
+
+		cost = 9
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+	relative_position_id = RKA_The_Industry_to_Reclaim_a_Reich
+	prerequisite = {
+	focus = RKA_Excavation_missions
+	 }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+
+		completion_reward = {
+					1147 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		1147 = {
+		add_resource = {
+					type = rubber
+					amount = 6
+				}
+
+		}
+	}
+	 }
+	
+	focus = {
+		id = RKA_Developing_the_Congo
+		icon = GFX_focus_COG_heart_of_africa
+		x = -2
+		y = 3
+
+		cost = 9
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+	relative_position_id = RKA_The_Industry_to_Reclaim_a_Reich
+	prerequisite = {
+	focus = RKA_Excavation_missions
+	 }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+
+		completion_reward = {
+					889 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+				add_resource = {
+					type = aluminium
+					amount = 6
+				}	
+				add_resource = {
+					type = tungsten
+					amount = 5
+				}
+				add_resource = {
+					type = chromium
+					amount = 4
+				}
+			}
+			}
+
+		}
+		
+	focus = {
+		id = RKA_Develop_Rwanda_Burundi
+		icon = GFX_focus_COG_heart_of_africa
+		x = 0
+		y = 3
+
+		cost = 9
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+	relative_position_id = RKA_The_Industry_to_Reclaim_a_Reich
+	prerequisite = {
+	focus = RKA_Excavation_missions
+	 }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+
+		completion_reward = {
+					769 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}	
+				add_resource = {
+					type = tungsten
+					amount = 3
+				}
+				add_resource = {
+					type = chromium
+					amount = 2
+				}
+			}
+			
+			768 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}	
+				add_resource = {
+					type = tungsten
+					amount = 3
+				}
+			}
+			}
+
+		}
+		
+	focus = {
+		id = RKA_Make_use_of_what_we_have
+		icon = GFX_focus_COG_heart_of_africa
+		x = 0
+		y = 4
+
+		cost = 9
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+	relative_position_id = RKA_The_Industry_to_Reclaim_a_Reich
+	prerequisite = {
+	focus = RKA_Developing_the_Congo
+	 }
+	 prerequisite = {
+	 focus = RKA_Develop_Rwanda_Burundi
+	  }
+	 prerequisite = {
+	 focus = RKA_Madagaskar_Tire_Rush
+	  }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+
+		completion_reward = {
+		
+			
+			}
+
+		}
+	
+	focus = {
+		id = RKA_Prioritize_Economic_Growth
+		icon = GFX_focus_COG_heart_of_africa
+		x = -2
+		y = 5
+
+		cost = 9
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+	relative_position_id = RKA_The_Industry_to_Reclaim_a_Reich
+	 prerequisite = {
+	 focus = RKA_Make_use_of_what_we_have
+	  }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		mutually_exclusive = {
+		focus = RKA_No_Time_for_Civillians
+		 }
+
+		completion_reward = {
+		546 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+				}
+			}
+		546 = {
+		add_resource = {
+					type = rubber
+					amount = 6
+				}
+
+		}	
+			
+			}
+
+		}
+		
+	focus = {
+		id = RKA_First_Non_Segregated_University
+		icon = GFX_focus_COG_heart_of_africa
+		x = -2
+		y = 6
+
+		cost = 9
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+	relative_position_id = RKA_The_Industry_to_Reclaim_a_Reich
+	 prerequisite = {
+	 focus = RKA_Prioritize_Economic_Growth
+	  }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+
+		completion_reward = {
+       add_research_slot = 1	
+			
+			}
+
+		}
+		
+	focus = {
+		id = RKA_No_Time_for_Civillians
+		icon = GFX_focus_COG_heart_of_africa
+		x = 2
+		y = 5
+
+		cost = 9
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+	mutually_exclusive = {
+	focus = RKA_Prioritize_Economic_Growth
+	 }
+	relative_position_id = RKA_The_Industry_to_Reclaim_a_Reich
+	 prerequisite = {
+	 focus = RKA_Make_use_of_what_we_have
+	  }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+
+		completion_reward = {
+		546 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+			}	
+			
+			}
+
+		}
+	
+	focus = {
 		id = RKA_The_Army_to_Reclaim_a_Reich
 		icon = GFX_focus_GER_realize_mittelafrika
-		x = 20
+		x = 43
 		y = 0
 
 		cost = 2
@@ -1085,8 +1604,11 @@ start_border_war = {
 		
 
 		completion_reward = {
+	add_ideas = {
+	RKA_South_African_War
 		}
 	}
+	 }
 	
 	focus = {
 		id = RKA_The_Home_Front
