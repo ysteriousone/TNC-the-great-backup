@@ -1410,6 +1410,8 @@ start_border_war = {
 			}
 
 		}
+		
+
 	
 	focus = {
 		id = RKA_Prioritize_Economic_Growth
@@ -1477,6 +1479,7 @@ start_border_war = {
 		}
 
 		available = {
+		has_government = democratic
 
 		}
 
@@ -1542,6 +1545,126 @@ start_border_war = {
 					instant_build = yes
 				}
 			}	
+			
+			}
+
+		}
+		
+	focus = {
+		id = RKA_Militarise_German_Africa
+		icon = GFX_focus_COG_heart_of_africa
+		x = 2
+		y = 6
+
+		cost = 9
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+	relative_position_id = RKA_The_Industry_to_Reclaim_a_Reich
+	 prerequisite = {
+	 focus = RKA_No_Time_for_Civillians
+	  }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+
+		completion_reward = {
+		546 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+			}	
+			
+			}
+
+		}
+		
+	focus = {
+		id = RKA_Our_own_4_year_plan
+		icon = GFX_focus_COG_heart_of_africa
+		x = 0
+		y = 7
+
+		cost = 9
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+	relative_position_id = RKA_The_Industry_to_Reclaim_a_Reich
+	 prerequisite = {
+	 focus = RKA_First_Non_Segregated_University
+	 focus = RKA_Militarise_German_Africa
+	  }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+
+		completion_reward = {
+		
+			
+			}
+
+		}
+		
+	focus = {
+		id = RKA_Workshop_of_Africa
+		icon = GFX_focus_COG_heart_of_africa
+		x = 0
+		y = 8
+
+		cost = 9
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+       industrial_complex > 49
+	   arms_factory > 49
+		}
+
+		bypass = {
+
+		}
+	relative_position_id = RKA_The_Industry_to_Reclaim_a_Reich
+	 prerequisite = {
+	 focus = RKA_Our_own_4_year_plan
+	  }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+
+		completion_reward = {
+		
 			
 			}
 
