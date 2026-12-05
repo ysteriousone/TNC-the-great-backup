@@ -6,6 +6,25 @@
 
 add_namespace = world
 
+add_namespace =  misc
+
+
+#HEROBRINE
+news_event = {
+	id = misc.1
+	title = misc.1.t
+	desc = misc.1.desc
+	picture = GFX_news_herobrine
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = misc.1.a
+	}
+}
+
 
 #ROC faction formed
 news_event = {

@@ -6,6 +6,11 @@ spriteTypes = {
 	}
 	
 	spriteType = {
+		name = "GFX_news_herobrine"
+		texturefile = "gfx/event_pictures/event_herobrine.dds"
+	}
+	
+	spriteType = {
 		name = "GFX_news_balkan_war"
 		texturefile = "gfx/event_pictures/event_Balkan_War.dds"
 	}

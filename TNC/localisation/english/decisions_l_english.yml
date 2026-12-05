@@ -76,6 +76,11 @@
  Lock_down_the_Danish_Belt: "Lock down the Danish Belt!"
  Arm_Sapmi_people: "Arm the Sapmi!"
  
+ # Mittleafrika
+ 
+ The_SS_in_Africa_cat: "The SS in Afrika"
+ The_SS_in_Africa_cat_cat_desc: "When the last Panzer of the Heer rolled its way into the underbelly of a Kriegsmarine transport ship, when the last combat squadrons of the Luftwaffe were reassigned home and the quarters of field commanders were emptied, the only truly German force on the African Continent were men of the Schutzstaffe, effectively stranded alone on hostile, unenlightened, foreign soil.\n\nThrough ingenuity, expertise, and loyalty to our leaders in Berlin, we have thus far survived the harsh Dark Continent. We have sent its native beasts, humanoid degenerates or natural woes, away from our claims; we have assisted our fellow Volkdeutsch settlers in taming the land; and we have given the uncivilised the chance to labour in service of our Vaterland.\n\nLet this Continent, Berlin, and the World know of the true honour of the African SS – our unwavering loyalty to the rightful cause of the Fuhrer and the Reich!"
+ 
  decision_cost_CP_15: "£command_power  §Y15§!"
  decision_cost_CP_15_blocked: "£command_power  §R15§!"
  decision_cost_CP_15_tooltip: "It costs £command_power  §Y15§! to take the decision"
@@ -231,84 +236,6 @@
  IMPORTED_FILM_INDUSTRY: "Import Propaganda Films"
  DOMESTIC_FILM_INDUSTRY_DESC: "The [ROOT.GetAdjective] film industry has developed significantly in the last decade. With a population starved for entertainment, we stand to benefit from a cinematic production designed to stir patriotic sentiment."
  IMPORTED_FILM_INDUSTRY_DESC: "Our benefactors and allies are making strategic use of propaganda films. With a little investment, we could screen these productions around our own country in order to stir the war effort amongst our people."
- ##Eng films for above
- the_lion_has_wings: "The Lion Has Wings"
- the_battle_of_london: "The Battle of London"
- queens_messengers: "Queen's Messengers"
- in_which_we_serve: "In Which We Serve"
- the_volunteer: "The Volunteer"
- fires_were_started: "Fires Were Started"
- ##Aus
- men_of_timor: "Men of Timor"
- soldiers_without_uniform: "Soldiers Without Uniform"
- mid_east: "Mid East"
- ##Can
- atlantic_patrol: "Atlantic Patrol"
- front_of_steel: "Front of Steel"
- home_front: "Home Front"
- wings_of_youth: "Wings of Youth"
- all_out_for_war: "All Out for War"
- banshees_over_canada: "Banshees Over Canada"
- ##RAJ_agrarian_society$§
- the_planes_of_hindustan: "The Planes of Hindustan"
- road_to_victory: "Road to Victory"
- hes_in_the_navy: "He's in the Navy"
- in_self_defence: "In Self Defence"
- ##USA
- women_in_defense: "Women in Defense"
- winning_your_wings: "Winning Your Wings"
- the_world_at_war: "The World at War"
- mission_accomplished: "Mission Accomplished"
- the_fleet_that_came_to_stay: "The Fleet That Came to Stay"
- fury_in_the_pacific: "Fury in the Pacific"
- its_your_war_too: "It's Your War Too"
- ##Holland/Belgium
- belguique_toujours: "Belgique Toujours"
- high_stakes_in_the_east: "High Stakes in the East"
- glorious_colours: "Glorious Colours"
- litte_belgium: "Little Belgium"
- ##Sov
- for_the_front: "For the Front"
- the_peoples_avengers: "The People's Avengers"
- day_of_war: "Day of War"
- film_motherland: "Motherland"
- sons_of_the_motherland: "Sons of the Motherland"
- moscow_strikes_back: "Moscow Strikes Back"
- ##Ger
- fluchtlinge: "Fluchtlinge"
- film_bismarck: "Bismarck"
- wunschkonzert: "Wunschkonzert"
- anschlag_auf_baku: "Anschlag Auf Baku"
- die_entlassung: "Die Entlassung"
- besatzung_dora: "Besatzung Dora"
- opfergang: "Opfergang"
- panorama: "Panorama"
- kolberg: "Kolberg"
- ##Japan
- monkey_king: "Monkey King"
- genghis_khan: "Genghis Khan"
- vow_in_the_desert: "Vow in the Desert"
- song_of_the_white_orchid: "Song of the White Orchid"
- five_scouts: "Five Scouts"
- fire_on_that_flag: "Fire on That Flag!"
- momotarou_umi_no_shinpei: "Momotaro's Divine Sea Warriors"
- ##Ita (hard to find it seems)
- condottieri: "Condottieri"
- scipio_africano: "Scipio Africano"
- the_man_with_the_cross: "The Man With the Cross"
- ##China
- mulan: "Mulan Joins the Army"
- defend_our_land: "Defend Our Land"
- storm_on_the_border: "Storm on the Border"
- children_of_china: "Children of China"
-
- ##Generic
- our_war: "Our War"
- the_war_for_our_existence: "The War for our Existence"
- war_in_the_skies: "War in the Skies"
- flags_raised: "Flags Raised"
- the_day_of_sacrifice: "The Day of Sacrifice"
- blood_and_toil: "Blood and Toil"
 
 
  ############### Foreign MIOs ###############

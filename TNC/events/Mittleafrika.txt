@@ -246,6 +246,10 @@ country_event = {
 				ideology = fascism
 				popularity = 0.09
 			}
+	country_event = {
+	id = hitler.4
+	days = 1
+	 }
 
 }
 
@@ -258,6 +262,63 @@ country_event = {
 				ideology = fascism
 				popularity = -0.09
 			}
+	country_event = {
+	id = hitler.3
+	days = 1
+	 }
+
+}
+
+  }
+  
+     # French Victory
+country_event = {
+	id = hitler.3
+	title = hitler.3.t
+	desc = hitler.3.d
+	picture = GFX_report_event_spain_civil_war_soldiers
+
+	fire_only_once = yes
+    is_triggered_only = yes 
+	option = { #Baguette
+		name = hitler.3.a  
+
+}
+
+  }
+  
+     # German Victory
+country_event = {
+	id = hitler.4
+	title = hitler.4.t
+	desc = hitler.4.d
+	picture = GFX_report_event_spain_civil_war_soldiers
+
+	fire_only_once = yes
+    is_triggered_only = yes 
+	option = { #Bavaria
+		name = hitler.4.a  
+
+}
+
+  }
+  
+      # Herobrine sighting
+country_event = {
+	id = hitler.5
+	title = hitler.5.t
+	desc = hitler.5.d
+	picture = GFX_news_herobrine
+
+	fire_only_once = yes
+    is_triggered_only = yes 
+	option = { #Wowow Creepypasta
+		name = hitler.5.a  
+		
+	news_event = {
+	id = misc.1
+	days = 10
+	 }
 
 }
 
@@ -494,3 +555,5 @@ country_event = {
 }
 
   }
+  
+  

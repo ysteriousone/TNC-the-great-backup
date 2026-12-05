@@ -39,3 +39,11 @@ Bundestaat_cat = {
     tag = RKA
 		}
 	}
+	
+Mittelafrika_Four_Year_Plan_cat = {
+	icon = generic_political_actions
+	
+	allowed = {
+    tag = RKA
+		}
+	}
