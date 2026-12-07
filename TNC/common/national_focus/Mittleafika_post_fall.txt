@@ -192,6 +192,7 @@ focus_tree = {
 	focus = RKA_Confrontation_at_Dar_es_Salam
 	 }
 		completion_reward = {
+
 		}
 	}
 	
@@ -206,6 +207,8 @@ focus_tree = {
 		ai_will_do = {
 			factor = 1
 		}
+		
+
 
 		available = {
     NOT = {
@@ -841,6 +844,9 @@ start_border_war = {
 		}
 
 		bypass = {
+		NOT = {
+		country_exists = SOM
+		 }
 
 		}
 
@@ -969,6 +975,348 @@ start_border_war = {
 	}
 	
 	focus = {
+		id = RKA_Supporting_Windsor_Exiles
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 9
+		y = 14
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	 has_government = democratic
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	prerequisite = {
+	focus = RKA_Join_the_Free_World
+	 }
+		completion_reward = {
+		}
+	}
+	
+	focus = {
+		id = RKA_The_Friendship_Pact
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 9
+		y = 15
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	 has_government = democratic
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	prerequisite = {
+	focus = RKA_Join_the_Free_World
+	 }
+		completion_reward = {
+		}
+	}
+	
+	focus = {
+		id = RKA_The_Friendship_Pact
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 9
+		y = 15
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	 has_government = democratic
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	prerequisite = {
+	focus = RKA_Join_the_Free_World
+	 }
+		completion_reward = {
+		}
+	}
+	
+	focus = {
+		id = RKA_Eyes_on_Egypt
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 9
+		y = 15
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	 has_government = democratic
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	prerequisite = {
+	focus = RKA_The_Friendship_Pact
+	 }
+		completion_reward = {
+		every_state = {
+		limit = {
+		is_core_of = EGY
+		}
+	add_claim_by = RKA
+	 }
+		}
+	}
+	
+	focus = {
+		id = RKA_Preparing_for_the_British_Reclamation
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 11
+		y = 14
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	 has_government = democratic
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	prerequisite = {
+	focus = RKA_Join_the_Free_World
+	 }
+		completion_reward = {
+		}
+	}
+	
+	focus = {
+		id = RKA_Funding_The_Isles_rebels
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 11
+		y = 15
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	 has_government = democratic
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	prerequisite = {
+	focus = RKA_Preparing_for_the_British_Reclamation
+	 }
+		completion_reward = {
+	ENG = {
+	country_event = {
+	id = eng.3
+	days = 3
+	 }
+	  }
+		}
+	}
+
+	
+	focus = {
+		id = RKA_Liberate_London
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 10
+		y = 16
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	 ENG = {
+	 has_stability < 0.5
+	  }
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	prerequisite = {
+	focus = RKA_Funding_The_Isles_rebels
+	 }
+	 prerequisite = {
+	 focus = RKA_Eyes_on_Egypt
+	 }
+		completion_reward = {
+	declare_war_on = {
+	target = ENG
+	type = annex_everything
+	 }
+		}
+	}
+	
+	focus = {
+		id = RKA_Remember_the_Mission
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 11
+		y = 17
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	 ENG = {
+	 has_stability < 0.5
+	  }
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	 prerequisite = {
+	 focus = RKA_Liberate_London
+	 }
+		completion_reward = {
+	declare_war_on = {
+	target = ENG
+	type = annex_everything
+	 }
+		}
+	}
+	
+	focus = {
+		id = RKA_The_Faults_of_Fascism
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 9
+		y = 17
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	 ENG = {
+	 has_stability < 0.5
+	  }
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	 prerequisite = {
+	 focus = RKA_Liberate_London
+	 }
+		completion_reward = {
+	declare_war_on = {
+	target = ENG
+	type = annex_everything
+	 }
+		}
+	}
+	
+	focus = {
+		id = RKA_Divide_the_Spoils
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 10
+		y = 18
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	 NOT = {
+	 country_exists = ENG
+	  }
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	 prerequisite = {
+	 focus = RKA_The_Faults_of_Fascism
+	 }
+	 prerequisite = {
+	 focus = RKA_Remember_the_Mission
+	  }
+		completion_reward = {
+	CAN = {
+	transfer_state = 446
+		}
+	}
+	 }
+	
+	focus = {
 		id = RKA_Forge_our_own_Free_World
 		icon = GFX_focus_GER_realize_mittelafrika
 		x = 6
@@ -1032,6 +1380,42 @@ start_border_war = {
 	 }
 		completion_reward = {
        add_to_faction = SOK
+		}
+	}
+	
+	focus = {
+		id = RKA_Alligning_West_Africa
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 7
+		y = 15
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	 NOT = {
+	 country_exists = CMR
+	  }
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	prerequisite = {
+	focus = RKA_Our_word_from_Sokoto
+	 }
+		completion_reward = {
+       add_to_faction = DAH
+	   add_to_faction = TOG
+	   add_to_faction = GHA
+	   add_to_faction = MLI
 		}
 	}
 	
@@ -1108,6 +1492,303 @@ start_border_war = {
 	}
 	
 	focus = {
+		id = RKA_The_Perfect_launchpad
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 6
+		y = 16
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+		NOT = {
+		country_exists = NFA
+		 }
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	prerequisite = {
+	focus = RKA_Liberate_Algiers
+	 }
+	 prerequisite = {
+	 focus = RKA_Alligning_West_Africa
+	  }
+		completion_reward = {
+		}
+	}
+	
+	focus = {
+		id = RKA_Intervene_in_the_Spanish_Civil_War
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 6
+		y = 17
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	prerequisite = {
+	focus = RKA_The_Perfect_launchpad
+	 }
+		completion_reward = {
+	declare_war_on = {
+	target = SPR
+	type = annex_everything
+	 }
+		}
+	}
+	
+	focus = {
+		id = RKA_Against_Socialism
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 5
+		y = 18
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	prerequisite = {
+	focus = RKA_Intervene_in_the_Spanish_Civil_War
+	 }
+		completion_reward = {
+	declare_war_on = {
+	target = SPR
+	type = annex_everything
+	 }
+		}
+	}
+	
+	focus = {
+		id = RKA_Vorwarts_to_Paris
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 7
+		y = 18
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	prerequisite = {
+	focus = RKA_Intervene_in_the_Spanish_Civil_War
+	 }
+		completion_reward = {
+	declare_war_on = {
+	target = SPR
+	type = annex_everything
+	 }
+		}
+	}
+	
+	focus = {
+		id = RKA_Gift_France_to_France
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 6
+		y = 19
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+		NOT = {
+		country_exists = FRA
+		}
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	prerequisite = {
+	focus = RKA_Vorwarts_to_Paris
+	 }
+	 prerequisite = {
+	 focus = RKA_Against_Socialism
+	  }
+		completion_reward = {
+   every_state = {
+   limit = {
+   is_core_of = FRA
+   }
+   add_core_of = FFR
+    }
+	FFR = {
+	transfer_state = 1096
+	transfer_state = 1
+	transfer_state = 1095
+	transfer_state = 1092
+	transfer_state = 1094
+	transfer_state = 851
+	transfer_state = 735
+	transfer_state = 32
+	transfer_state = 21
+	transfer_state = 22
+	transfer_state = 20
+	transfer_state = 26
+	transfer_state = 25
+	transfer_state = 19
+	transfer_state = 806
+	transfer_state = 23
+	transfer_state = 33
+	transfer_state = 27
+	transfer_state = 24
+	transfer_state = 16
+	transfer_state = 15
+	transfer_state = 30
+	transfer_state = 14
+	transfer_state = 31
+	 }
+		}
+	}
+	
+		focus = {
+		id = RKA_The_End_of_Time
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 8
+		y = 21
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+	mutually_exclusive = {
+	focus = RKA_Join_the_Free_World
+	 }
+
+		available = {
+	 has_government = democratic
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	prerequisite = {
+	focus = RKA_Gift_France_to_France
+	focus = RKA_Divide_the_Spoils
+	 }
+		completion_reward = {
+     declare_war_on = {
+	 target = GER
+	  }
+	  declare_war_on = {
+	  target = WGR
+	   }
+	  declare_war_on  = {
+	  target = DDR
+	   }
+	  declare_war_on = {
+	  target = AUS
+	  }
+	  declare_war_on = {
+	  target = KAI
+	   }
+	  declare_war_on = {
+	  target = BGR
+	   }
+	  declare_war_on = {
+	  target = GMJ
+	   }
+		}
+	}
+	
+		focus = {
+		id = RKA_Freedom_Acheived
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 8
+		y = 22
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+	mutually_exclusive = {
+	focus = RKA_Join_the_Free_World
+	 }
+
+		available = {
+	 has_government = democratic
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	prerequisite = {
+	focus = RKA_The_End_of_Time
+	 }
+		completion_reward = {
+    every_state = {
+	limit = {
+	is_core_of = GER
+	 }
+	add_core_of = RKA
+	 }
+	set_cosmetic_tag = RKA_united_Germany
+		}
+	}
+		
+	
+	focus = {
 		id = RKA_Teufelslied
 		icon = GFX_RKA_Teufelslied
 		x = 10
@@ -1147,6 +1828,189 @@ start_border_war = {
 	focus = RKA_Confrontation_at_Dar_es_Salam
 	 }
 		completion_reward = {
+			play_song = "African Lullaby"
+		}
+	}
+	
+	focus = {
+		id = RKA_Huttigs_time_in_the_limelight
+		icon = GFX_RKA_Teufelslied
+		x = 11
+		y = 5
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	 has_government = burgundian_ideas
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+    prerequisite = {
+	focus = RKA_Teufelslied
+	 }
+		completion_reward = {
+		}
+	}
+	
+	focus = {
+		id = RKA_Unite_Madagascar_Administration
+		icon = GFX_RKA_Teufelslied
+		x = 9
+		y = 5
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	 has_government = burgundian_ideas
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+    prerequisite = {
+	focus = RKA_Teufelslied
+	 }
+		completion_reward = {
+	annex_country = {
+	tag = MAD
+	transfer_troops = yes
+	 }
+	 add_state_core = 543
+	 add_state_core = 1148
+	 add_state_core = 1147
+	 
+		}
+	}
+	
+	focus = {
+		id = RKA_Make_our_ambitions_clear
+		icon = GFX_RKA_Teufelslied
+		x = 10
+		y = 6
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	 has_government = burgundian_ideas
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+    prerequisite = {
+	focus = RKA_Unite_Madagascar_Administration
+	 }
+	 prerequisite = {
+	 focus = RKA_Huttigs_time_in_the_limelight
+	  }
+		completion_reward = {
+	 
+		}
+	}
+	
+	focus = {
+		id = RKA_We_are_not_coming_home
+		icon = GFX_RKA_Teufelslied
+		x = 10
+		y = 7
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	 has_government = burgundian_ideas
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+    prerequisite = {
+	focus = RKA_Make_our_ambitions_clear
+	 }
+		completion_reward = {
+	 
+		}
+	}
+	
+	focus = {
+		id = RKA_Form_the_Ordenstaats
+		icon = GFX_RKA_Teufelslied
+		x = 9
+		y = 8
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	 has_government = burgundian_ideas
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+    prerequisite = {
+	focus = RKA_Make_our_ambitions_clear
+	 }
+		completion_reward = {
+	release = COG
+	COG = {
+	transfer_state = 772
+	 }
+			set_autonomy = {
+		target = COG
+		autonomous_state = autonomy_puppet
+	}
+	 
 		}
 	}
 	
@@ -2306,6 +3170,7 @@ start_border_war = {
 		ai_will_do = {
 			factor = 1
 		}
+
 
 		available = {
     has_war_with = SAF

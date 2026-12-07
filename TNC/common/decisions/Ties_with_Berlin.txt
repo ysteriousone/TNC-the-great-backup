@@ -123,7 +123,7 @@ Civillizing_Mission_in_Portugese_Lands = {
 		
 	complete_effect = {
 	country_event = {
-	id = hitler.3
+	id = hitler.6
 	 }
 		}
 

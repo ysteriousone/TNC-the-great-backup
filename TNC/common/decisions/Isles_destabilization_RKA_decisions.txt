@@ -1,0 +1,148 @@
+Goring_Isles_destabilization_cat = {
+
+	
+	Chokeholding_British_Supplies = {
+		icon = generic_industry
+		cost = 150
+		fire_only_once = yes
+
+		visible = {
+    always = yes
+		}
+
+		available = {
+		controls_state = 903
+		controls_state = 269
+		}
+
+		complete_effect = {
+		ENG = {
+		add_stability = -0.2
+		 }
+			add_popularity = {
+				ideology = fascism
+				popularity = -0.05
+			}
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+	}
+	
+	Make_a_fool_out_of_Mosley = {
+		icon = generic_industry
+		cost = 200
+		fire_only_once = no
+		days_re_enable = 70
+
+		visible = {
+    always = yes
+		}
+
+		available = {
+		fascism < 0.5
+		}
+
+		complete_effect = {
+		ENG = {
+		add_stability = -0.1
+		 }
+		add_popularity = {
+				ideology = fascism
+				popularity = -0.05
+			}
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+	}
+	
+	Bring_up_Malayan_Embarassment = {
+		icon = generic_industry
+		cost = 150
+		fire_only_once = yes
+
+		visible = {
+    always = yes
+		}
+
+		available = {
+		NOT = {
+		country_exists = BML
+		 }
+		}
+
+		complete_effect = {
+		ENG = {
+		add_stability = -0.3
+		 }
+		add_popularity = {
+				ideology = fascism
+				popularity = -0.09
+			}
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+	}
+	
+	Make_Fun_of_Georges_Schizo = {
+		icon = generic_industry
+		cost = 300
+		fire_only_once = yes
+
+		visible = {
+    always = yes
+		}
+
+		available = {
+		ENG = {
+		burgundian_ideas > 0.2
+		}
+		 }
+
+		complete_effect = {
+		ENG = {
+		add_stability = -0.2
+		 }
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+	}
+	
+	Light_the_Flame_on_the_Isles = {
+		icon = generic_industry
+		cost = 600
+		fire_only_once = yes
+
+		visible = {
+    always = yes
+		}
+
+		available = {
+		ENG = {
+		has_stability < 0.6
+		}
+		has_war_with = ENG
+		 }
+
+		complete_effect = {
+		CAN = {
+		transfer_state = 136
+		transfer_state = 123
+		transfer_state = 122
+		 }
+	
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+	}
+	
+	}

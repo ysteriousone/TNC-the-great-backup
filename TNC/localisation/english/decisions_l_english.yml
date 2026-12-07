@@ -81,6 +81,9 @@
  The_SS_in_Africa_cat: "The SS in Afrika"
  The_SS_in_Africa_cat_cat_desc: "When the last Panzer of the Heer rolled its way into the underbelly of a Kriegsmarine transport ship, when the last combat squadrons of the Luftwaffe were reassigned home and the quarters of field commanders were emptied, the only truly German force on the African Continent were men of the Schutzstaffe, effectively stranded alone on hostile, unenlightened, foreign soil.\n\nThrough ingenuity, expertise, and loyalty to our leaders in Berlin, we have thus far survived the harsh Dark Continent. We have sent its native beasts, humanoid degenerates or natural woes, away from our claims; we have assisted our fellow Volkdeutsch settlers in taming the land; and we have given the uncivilised the chance to labour in service of our Vaterland.\n\nLet this Continent, Berlin, and the World know of the true honour of the African SS – our unwavering loyalty to the rightful cause of the Fuhrer and the Reich!"
  
+ Mittelafrika_Four_Year_Plan_cat: "The Four Year Plan"
+ Mittleafrika_Four_Year_Plan_cat_desc: "A German Africa with no industrial output is a German Africa worth nothing. If we are to reclaim our glorious Fatherland, we need a powerful industry. So, we expect to industrialize all sectors of Reichskomissariat Mittelafrika and prop up a satisfactory economy. \n\nBut it remains to be seen just how much the dark heart of the Continent can modernize..."
+ 
  decision_cost_CP_15: "£command_power  §Y15§!"
  decision_cost_CP_15_blocked: "£command_power  §R15§!"
  decision_cost_CP_15_tooltip: "It costs £command_power  §Y15§! to take the decision"

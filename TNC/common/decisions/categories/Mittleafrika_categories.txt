@@ -47,3 +47,11 @@ Mittelafrika_Four_Year_Plan_cat = {
     tag = RKA
 		}
 	}
+	
+Goring_Isles_destabilization_cat = {
+	icon = generic_political_actions
+	
+	allowed = {
+    tag = RKA
+		}
+	}

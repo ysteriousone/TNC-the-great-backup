@@ -135,6 +135,34 @@ country_event = {
 
   }
   
+# British Isles in Chaos
+country_event = {
+	id = eng.3
+	title = eng.3.t
+	desc = eng.3.d
+	picture = GFX_report_event_spain_civil_war_soldiers
+
+	fire_only_once = yes
+    is_triggered_only = yes 
+	option = { # The People raise their voices
+		name = eng.3.a  
+120 = {
+set_demilitarized_zone = yes
+ }
+ 
+122 = {
+set_demilitarized_zone = yes
+ }
+ 
+123 = {
+set_demilitarized_zone = yes
+ }
+
+
+}
+
+  }
+  
   
 #  BUF Bonus Act
 country_event = {
