@@ -24,3 +24,14 @@ set_popularities = {
 	communism = 5
 	neutrality = 75
 }
+
+	create_country_leader = {
+			name = "VD Savarkar"
+			desc = "POLITICS_SAVARKAR_DESC"
+			picture = Savarkar.dds		
+			expire = "1965.1.1"
+			ideology = nazism
+			traits = {
+				
+			}
+		}

@@ -197,6 +197,42 @@ focus_tree = {
 	}
 	
 	focus = {
+		id = RKA_Consolidate_Fuhrerprinzip
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -3
+		y = 5
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+    NOT = {
+	country_exists = SAF
+	 }
+	 always = no
+		}		
+	 
+	 bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		
+    prerequisite = {
+	focus = RKA_Rise_of_Evil
+	 }
+		completion_reward = {
+
+		}
+	}
+	
+	focus = {
 		id = RKA_Lighting_up_the_Dark_Continent
 		icon = GFX_focus_GER_realize_mittelafrika
 		x = 4
@@ -859,6 +895,7 @@ start_border_war = {
 		completion_reward = {
     declare_war_on = {
 	target = SOM
+	type = annex_everything
 	 }
 	 
 		}
@@ -1528,7 +1565,7 @@ start_border_war = {
 	
 	focus = {
 		id = RKA_Intervene_in_the_Spanish_Civil_War
-		icon = GFX_focus_GER_realize_mittelafrika
+		icon = GFX_focus_generic_free_iberia
 		x = 6
 		y = 17
 
@@ -1723,29 +1760,37 @@ start_border_war = {
 	focus = RKA_Divide_the_Spoils
 	 }
 		completion_reward = {
-     declare_war_on = {
-	 target = GER
-	  }
-	  declare_war_on = {
-	  target = WGR
-	   }
-	  declare_war_on  = {
-	  target = DDR
-	   }
-	  declare_war_on = {
-	  target = AUS
-	  }
-	  declare_war_on = {
-	  target = KAI
-	   }
-	  declare_war_on = {
-	  target = BGR
-	   }
-	  declare_war_on = {
-	  target = GMJ
-	   }
-		}
+	declare_war_on = {
+		target = GER
+		type = annex_everything
 	}
+	declare_war_on = {
+		target = WGR
+		type = annex_everything
+	}
+	declare_war_on = {
+		target = DDR
+		type = annex_everything
+	}
+	declare_war_on = {
+		target = AUS
+		type = annex_everything
+	}
+	declare_war_on = {
+		target = KAI
+		type = annex_everything
+	}
+	declare_war_on = {
+		target = BGR
+		type = annex_everything
+	}
+	declare_war_on = {
+		target = GMJ
+		type = annex_everything
+	}
+}
+
+		}
 	
 		focus = {
 		id = RKA_Freedom_Acheived
@@ -2138,7 +2183,7 @@ start_border_war = {
 	
 	focus = {
 		id = RKA_Excavation_missions
-		icon = GFX_focus_GER_realize_mittelafrika
+		icon = GFX_focus_generic_mining_industry
 		x = 0
 		y = 2
 
@@ -2485,7 +2530,7 @@ start_border_war = {
 		
 	focus = {
 		id = RKA_No_Time_for_Civillians
-		icon = GFX_focus_COG_heart_of_africa
+		icon = GFX_focus_generic_military_industry
 		x = 2
 		y = 5
 

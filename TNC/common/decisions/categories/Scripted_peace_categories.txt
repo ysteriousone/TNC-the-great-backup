@@ -18,6 +18,22 @@ Malaysian_insurgency_peace_cat = {
 	}
 }
 
+Egyptian_War_cat = {
+	icon = generic_political_actions
+	
+	allowed = {
+			tag = ENG
+		}
+	}
+
+Malaysian_insurgency_peace_cat = {
+	icon = generic_political_actions
+	
+	allowed = {
+			tag = ETH
+	}
+}
+
 Balkan_war_peace_cat = {
 	icon = generic_political_actions
 	

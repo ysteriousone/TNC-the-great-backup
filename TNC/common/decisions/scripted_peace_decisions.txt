@@ -1,3 +1,90 @@
+Egyptian_War_cat = {
+
+	Retreat_from_Africa = {
+		icon = generic_industry
+		cost = 0
+		fire_only_once = yes
+
+		allowed = {
+			original_tag = ENG
+		}
+
+		visible = {
+			has_war_with = RKA
+		}
+
+		available = {
+			has_war_with = RKA
+			RKA = {
+				controls_state = 447
+				controls_state = 903
+			}
+		}
+
+		complete_effect = {
+			white_peace = RKA
+			RKA = {
+					annex_country = {
+						target = EGY
+						transfer_troops = yes
+					}
+				
+				transfer_state = 269
+				transfer_state = 903
+				transfer_state = 905
+				transfer_state = 547
+				transfer_state = 904
+				transfer_state = 700
+				transfer_state = 701
+				 }
+			}
+
+		ai_will_do = {
+			base = 10
+		}
+	}
+	 }
+	 
+	 
+East_African_War_cat = {
+
+	The_Raid_is_Complete = {
+		icon = generic_industry
+		cost = 0
+		fire_only_once = yes
+
+		allowed = {
+			original_tag = SOM
+		}
+
+		visible = {
+		always = yes
+		}
+
+		available = {
+			has_war_with = ETH
+				controls_state = 836
+				controls_state = 835
+		}
+
+		complete_effect = {
+			white_peace = ETH
+				
+				transfer_state = 835
+				transfer_state = 836
+				transfer_state = 268
+		268 = {
+		set_demilitarized_zone = yes
+		 }
+			}
+
+		ai_will_do = {
+			base = 10
+		}
+	}
+	 }
+
+
 Malaysian_insurgency_peace_cat = {
 
 	british_victory = {

@@ -99,6 +99,15 @@ set_popularities = {
 }
 
 
-recruit_character = KOM_pavel_murashev
+	create_country_leader = {
+			name = "Mikhail Tukhachevsky"
+			desc = ""
+			picture = Tukhachevsky.dds		
+			expire = "1965.1.1"
+			ideology = leninism
+			traits = {
+				
+			}
+		}
 
 
