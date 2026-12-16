@@ -1,0 +1,67 @@
+﻿division_template = {
+	name = "Divisione Reale"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		artillery = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Guardia Borbonica"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "1a Guardia Reale di Napoli"
+		location = 819
+		division_template = "Guardia Borbonica"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "1a Divisione 'Campania'"
+		location = 819
+		division_template = "Divisione Reale"
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "2a Divisione 'Puglia'"
+		location = 819
+		division_template = "Divisione Reale"
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "3a Divisione 'Calabria'"
+		location = 819
+		division_template = "Divisione Reale"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "4a Divisione 'Abruzzo'"
+		location = 819
+		division_template = "Divisione Reale"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+}

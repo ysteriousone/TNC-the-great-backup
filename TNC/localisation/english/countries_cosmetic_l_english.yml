@@ -1,5 +1,15 @@
 ﻿l_english:
 
+ Italy_formable_communism: "Italian Socialist Republic"
+ Italy_formable_communism_DEF: "The Italian Socialist Republic"
+ Italy_formable_fascism: "Neo-Roman Empire"
+ Italy_formable_fascism_DEF: "The Neo-Roman Empire"
+ Italy_formable_neutrality: "Holy Kingdoms of Italia"
+ Italy_formable_neutrality_DEF: "The Holy Kingdoms of Italia"
+ Italy_formable_acceleration: "Red Flood Italy"
+ Italy_formable_acceleration_DEF: "Red Flood Italy"
+ Italy_formable_ADJ: "Italian"
+
  USA_Corcossa: "Imperial Dynasty of America"
  USA_Corcossa_DEF: "The Imperial Dynasty of America"
  

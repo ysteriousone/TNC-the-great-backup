@@ -1,0 +1,90 @@
+﻿division_template = {
+	name = "Divisione di Fanteria"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Reggimento Lagunare"
+	regiments = {
+		marines = { x = 0 y = 0 }
+		marines = { x = 0 y = 1 }
+		marines = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Guardia Arciducale"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "1a Guardia Arciducale 'Venezia'"
+		location = 11584
+		division_template = "Guardia Arciducale"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "1o Reggimento Lagunare 'San Marco'"
+		location = 603
+		division_template = "Reggimento Lagunare"
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "1a Divisione 'Milano'"
+		location = 3780
+		division_template = "Divisione di Fanteria"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "2a Divisione 'Verona'"
+		location = 603
+		division_template = "Divisione di Fanteria"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "3a Divisione 'Padova'"
+		location = 3604
+		division_template = "Divisione di Fanteria"
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "4a Divisione 'Brescia'"
+		location = 11734
+		division_template = "Divisione di Fanteria"
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.8
+	}
+}

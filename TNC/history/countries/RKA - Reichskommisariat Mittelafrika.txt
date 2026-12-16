@@ -175,7 +175,7 @@ set_popularities = {
 		}
 		
 	create_country_leader = {
-			name = "Adolf Hitler?"
+			name = "Axis Mastercomputer"
 			desc = "POLITICS_HITLER_DESC"
 			picture = AM_Hitler.dds		
 			expire = "1965.1.1"
@@ -207,6 +207,7 @@ add_ideas = {
 	extensive_conscription
 	RKA_in_the_centre_of_Darkness
 	RKA_Corporate_Playground
+	SAF_history_of_segregation
 }
 
 

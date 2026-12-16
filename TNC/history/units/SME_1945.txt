@@ -1,0 +1,100 @@
+﻿division_template = {
+	name = "Legio Romana"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Ala Equitum"
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 1 y = 0 }
+		cavalry = { x = 1 y = 1 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Cohors Praetoria"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		light_armor = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "Legio I 'Nova Roma'"
+		location = 3901
+		division_template = "Legio Romana"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "Legio II 'Africana'"
+		location = 13650
+		division_template = "Legio Romana"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Legio III 'Sicilia'"
+		location = 3857
+		division_template = "Legio Romana"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Legio IV 'Mare Nostrum'"
+		location = 1149
+		division_template = "Legio Romana"
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Legio V 'Carthago'"
+		location = 13856
+		division_template = "Legio Romana"
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "I Ala Numidica"
+		location = 11954
+		division_template = "Ala Equitum"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "II Ala Deserta"
+		location = 13862
+		division_template = "Ala Equitum"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "Cohors I Praetoria"
+		location = 8069
+		division_template = "Cohors Praetoria"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.95
+	}
+}
