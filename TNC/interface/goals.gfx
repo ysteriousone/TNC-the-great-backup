@@ -8,6 +8,11 @@ spriteTypes = {
 	}	
 	
 	SpriteType = {
+	name = "GFX_generic_hourglass_break"
+	texturefile = "gfx/interface/goals/generic_hourglass_break.dds"			
+	}
+	
+	SpriteType = {
 	name = "GFX_goal_generic_anti_germany"
 	texturefile = "gfx/interface/goals/generic_anti_germany.dds"			
 	}

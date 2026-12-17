@@ -1256,6 +1256,80 @@ focus = {
 	}
 	
 	focus = {
+		id = RKA_Peace
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -3
+		y = 16
+	relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	has_war = no
+	 
+		}		
+	 
+	 bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	 
+	prerequisite = {
+	focus = RKA_End_for_the_World
+	 }
+	 
+		completion_reward = {
+    every_state= {
+	add_manpower = -2147483648
+	 }
+ }
+		}
+		
+	focus = {
+		id = RKA_The_last_Five
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -3
+		y = 17
+	relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	has_war = no
+	 
+		}		
+	 
+	 bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	 
+	prerequisite = {
+	focus = RKA_Peace
+	 }
+	 
+		completion_reward = {
+    random_owned_controlled_state= {
+	add_manpower = 5
+	 }
+ }
+		}
+	
+	focus = {
 		id = RKA_Lighting_up_the_Dark_Continent
 		icon = GFX_focus_GER_realize_mittelafrika
 		x = 4
@@ -2756,7 +2830,7 @@ start_border_war = {
 	
 		focus = {
 		id = RKA_The_End_of_Time
-		icon = GFX_focus_GER_realize_mittelafrika
+		icon = GFX_goal_generic_hourglass_break
 		x = 8
 		y = 21
 

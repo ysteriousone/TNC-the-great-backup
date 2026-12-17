@@ -1,0 +1,61 @@
+﻿####### OOB #######
+
+units = {
+
+	##### NAVAL UNITS #####
+
+	fleet = {
+
+		name = "Royal Canadian Navy"
+
+		naval_base = 12512 # Halifax
+
+		task_force = {
+
+			name = "Atlantic Escort Force"
+
+			location = 12512 # Halifax
+
+			ship = { name = "HMCS Warrior" definition = carrier equipment = { ship_hull_carrier_1 = { amount = 1 owner = CAN version_name = "Canadian Carrier Class" } } }
+
+			ship = { name = "HMCS Edward" definition = light_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = CAN version_name = "Canadian Cruiser Class" } } }
+
+			ship = { name = "HMCS Ontario" definition = light_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = CAN version_name = "Canadian Cruiser Class" } } }
+
+			ship = { name = "HMCS Haida" definition = destroyer start_experience_factor = 0.25 equipment = { ship_hull_light_2 = { amount = 1 owner = CAN version_name = "Tribal Class CAN" } } }
+
+			ship = { name = "HMCS Huron" definition = destroyer start_experience_factor = 0.25 equipment = { ship_hull_light_2 = { amount = 1 owner = CAN version_name = "Tribal Class CAN" } } }
+
+			ship = { name = "HMCS Iroquois" definition = destroyer start_experience_factor = 0.25 equipment = { ship_hull_light_2 = { amount = 1 owner = CAN version_name = "Tribal Class CAN" } } }
+
+			ship = { name = "HMCS Athabaskan" definition = destroyer start_experience_factor = 0.25 equipment = { ship_hull_light_2 = { amount = 1 owner = CAN version_name = "Tribal Class CAN" } } }
+
+			ship = { name = "HMCS Saguenay" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = CAN version_name = "River Class CAN" } } }
+
+			ship = { name = "HMCS Skeena" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = CAN version_name = "River Class CAN" } } }
+
+			ship = { name = "HMCS St. Laurent" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = CAN version_name = "River Class CAN" } } }
+
+			ship = { name = "HMCS Fraser" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = CAN version_name = "River Class CAN" } } }
+
+		}
+
+		task_force = {
+
+			name = "Pacific Squadron"
+
+			location = 1869 # Vancouver
+
+			ship = { name = "HMCS Ottawa" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = CAN version_name = "River Class CAN" } } }
+
+			ship = { name = "HMCS Restigouche" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = CAN version_name = "River Class CAN" } } }
+
+			ship = { name = "HMCS Assiniboine" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = CAN version_name = "River Class CAN" } } }
+
+			ship = { name = "HMCS Margaree" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = CAN version_name = "River Class CAN" } } }
+
+		}
+
+	}
+
+}
