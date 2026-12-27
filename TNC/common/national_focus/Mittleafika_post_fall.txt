@@ -1,5 +1,4 @@
-﻿
-focus_tree = {
+﻿focus_tree = {
 	id = Mittleafrika_focus_post_fall
 	
 	country = {
@@ -2724,6 +2723,434 @@ start_border_war = {
 		completion_reward = {
 		}
 	}
+
+	#Reorganise The Volunteer Force
+	focus = {
+		id = RKA_reorganise_the_volunteer_force
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -2
+		y = 1
+		relative_position_id = RKA_The_Army_to_Reclaim_a_Reich
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = RKA_The_Army_to_Reclaim_a_Reich  }
+		mutually_exclusive = { focus = RKA_form_an_irish_army  }
+		completion_reward = {
+			add_stability = 0.1
+			add_dynamic_modifier = { modifier = ARW_RKA_army_modifier}
+		}
+	}
+
+	#Form An Irish Army
+	focus = {
+		id = RKA_form_an_irish_army
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 2
+		y = 1
+		relative_position_id = RKA_The_Army_to_Reclaim_a_Reich
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = RKA_The_Army_to_Reclaim_a_Reich  }
+		mutually_exclusive = { focus = RKA_reorganise_the_volunteer_force  }
+		completion_reward = {
+			add_war_support = 0.15
+			add_dynamic_modifier = { modifier = ARW_RKA_army_modifier}
+		}
+	}
+
+	#Guerrilla Warfare Tactics
+	focus = {
+		id = RKA_guerrilla_warfare_tactics
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 0
+		y = 2
+		relative_position_id = RKA_The_Army_to_Reclaim_a_Reich
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = RKA_reorganise_the_volunteer_force  focus = RKA_form_an_irish_army  }
+		completion_reward = {
+			custom_effect_tooltip = army_modifier_tt
+			add_to_variable = {
+			    var = ARW_RKA_army_core_defence_factor
+			    value = 0.3
+			    tooltip =army_core_defence_factor_tt
+			}
+			add_to_variable = {
+			    var = ARW_RKA_army_defence_factor
+			    value = 0.05
+			    tooltip =army_defence_factor_tt
+			}
+		}
+	}
+
+	#Research Artillery Weapons
+	focus = {
+		id = RKA_research_artillery_weapons
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 4
+		y = 2
+		relative_position_id = RKA_The_Army_to_Reclaim_a_Reich
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+		prerequisite = { focus = RKA_reorganise_the_volunteer_force  focus = RKA_form_an_irish_army  }
+		completion_reward = {
+			add_tech_bonus = {
+			    bonus = 0.5
+			    uses = 1
+			    category = artillery
+			}
+			add_tech_bonus = {
+			    bonus = 0.5
+			    uses = 1
+			    category = cat_anti_tank
+			}
+			add_tech_bonus = {
+			    bonus = 0.5
+			    uses = 1
+			    category = cat_anti_air
+			}
+		}
+	}
+
+	#Form The Logistics Department
+	focus = {
+		id = RKA_form_the_logistics_department
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -4
+		y = 2
+		relative_position_id = RKA_The_Army_to_Reclaim_a_Reich
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = RKA_form_an_irish_army  focus = RKA_reorganise_the_volunteer_force  }
+		completion_reward = {
+			custom_effect_tooltip = army_modifier_tt
+			add_to_variable = {
+			    var = ARW_RKA_army_org_factor
+			    value = 0.2
+			    tooltip =army_org_factor_tt
+			}
+			add_to_variable = {
+			    var = ARW_RKA_army_attack_speed_factor
+			    value = 0.15
+			    tooltip =army_attack_speed_factor_tt
+			}
+		}
+	}
+
+	#Increase Artillery Effectiveness
+	focus = {
+		id = RKA_increase_artillery_effectiveness
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 2
+		y = 3
+		relative_position_id = RKA_The_Army_to_Reclaim_a_Reich
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = RKA_guerrilla_warfare_tactics  } prerequisite = { focus = RKA_research_artillery_weapons  }
+		completion_reward = {
+			custom_effect_tooltip = army_modifier_tt
+			add_to_variable = {
+			    var = ARW_RKA_army_artillery_attack_factor
+			    value = 0.2
+			    tooltip =army_artillery_attack_factor_tt
+			}
+			add_to_variable = {
+			    var = ARW_RKA_army_artillery_defence_factor
+			    value = 0.15
+			    tooltip =army_artillery_defence_factor_tt
+			}
+		}
+	}
+
+	#Advance Motorisation
+	focus = {
+		id = RKA_advance_motorisation
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -2
+		y = 3
+		relative_position_id = RKA_The_Army_to_Reclaim_a_Reich
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+		prerequisite = { focus = RKA_guerrilla_warfare_tactics  } prerequisite = { focus = RKA_form_the_logistics_department  }
+		completion_reward = {
+			add_tech_bonus = {
+			    bonus = 0.25
+			    uses = 1
+			    category = infantry_weapons
+			}
+			add_tech_bonus = {
+			    bonus = 0.5
+			    uses = 2
+			    category = motorized_equipment
+			}
+		}
+	}
+
+	#Expand Military Strength
+	focus = {
+		id = RKA_expand_military_strength
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 3
+		y = 5
+		relative_position_id = RKA_The_Army_to_Reclaim_a_Reich
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = RKA_the_hibernian_mountaineers  }
+		mutually_exclusive = { focus = RKA_expand_military_modernisation  }
+		completion_reward = {
+			custom_effect_tooltip = army_modifier_tt
+			add_to_variable = {
+			    var = ARW_RKA_conscription_factor
+			    value = 0.25
+			    tooltip =conscription_tt
+			}
+			add_to_variable = {
+			    var = ARW_RKA_training_time_factor
+			    value = -0.15
+			    tooltip =training_time_factor_tt
+			}
+		}
+	}
+
+	#The Hibernian Mountaineers
+	focus = {
+		id = RKA_the_hibernian_mountaineers
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 0
+		y = 4
+		relative_position_id = RKA_The_Army_to_Reclaim_a_Reich
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = RKA_increase_artillery_effectiveness  } prerequisite = { focus = RKA_advance_motorisation  }
+		completion_reward = {
+			custom_effect_tooltip = army_modifier_tt
+			add_to_variable = {
+			    var = ARW_RKA_special_forces_cap
+			    value = 3
+			    tooltip =special_forces_cap_tt
+			}
+			add_tech_bonus = {
+			    bonus = 1
+			    uses = 1
+			    category = mountaineers_tech
+			}
+		}
+	}
+
+	#Expand Military Modernisation
+	focus = {
+		id = RKA_expand_military_modernisation
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -3
+		y = 5
+		relative_position_id = RKA_The_Army_to_Reclaim_a_Reich
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = RKA_the_hibernian_mountaineers  }
+		mutually_exclusive = { focus = RKA_expand_military_strength  }
+		completion_reward = {
+			custom_effect_tooltip = army_modifier_tt
+			add_to_variable = {
+			    var = ARW_RKA_experience_gain_army_factor
+			    value = 0.45
+			    tooltip =experience_gain_army_factor_tt
+			}
+			add_to_variable = {
+			    var = ARW_RKA_army_org_factor
+			    value = 0.1
+			    tooltip =army_org_factor_tt
+			}
+			add_to_variable = {
+			    var = ARW_RKA_training_time_factor
+			    value = 0.15
+			    tooltip =training_time_factor_tt
+			}
+		}
+	}
+
+	#Construct Military Infastructure
+	focus = {
+		id = RKA_construct_military_infastructure
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -5
+		y = 6
+		relative_position_id = RKA_The_Army_to_Reclaim_a_Reich
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = RKA_expand_military_modernisation  }
+		completion_reward = {
+			custom_effect_tooltip = army_modifier_tt
+			add_to_variable = {
+			    var = ARW_RKA_production_speed_anti_air_building_factor
+			    value = 0.35
+			    tooltip =production_speed_anti_air_building_factor_tt
+			}
+			add_to_variable = {
+			    var = ARW_RKA_production_speed_supply_node_factor
+			    value = 0.25
+			    tooltip =production_speed_supply_node_factor_tt
+			}
+		}
+	}
+
+	#Research Armoured Groups
+	focus = {
+		id = RKA_research_armoured_groups
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -1
+		y = 6
+		relative_position_id = RKA_The_Army_to_Reclaim_a_Reich
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = RKA_expand_military_modernisation  }
+		completion_reward = {
+			add_tech_bonus = {
+			    bonus = 0.5
+			    uses = 1
+			    category = cat_light_armor
+			}
+			add_tech_bonus = {
+			    bonus = 0.5
+			    uses = 1
+			    category = cat_medium_armor
+			}
+			add_tech_bonus = {
+			    bonus = 0.5
+			    uses = 1
+			    category = cat_heavy_armor
+			}
+		}
+	}
+
+	#Total Offensive Strategy
+	focus = {
+		id = RKA_total_offensive_strategy
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 3
+		y = 7
+		relative_position_id = RKA_The_Army_to_Reclaim_a_Reich
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = RKA_expand_the_logistics_department  } prerequisite = { focus = RKA_establish_land_doctrine  }
+		completion_reward = {
+			custom_effect_tooltip = army_modifier_tt
+			add_to_variable = {
+			    var = ARW_RKA_army_attack_factor
+			    value = 0.25
+			    tooltip =army_attack_factor_tt
+			}
+			add_to_variable = {
+			    var = ARW_RKA_army_attack_speed_factor
+			    value = 0.15
+			    tooltip =army_attack_speed_factor_tt
+			}
+		}
+	}
+
+	#Establish Land Doctrine
+	focus = {
+		id = RKA_establish_land_doctrine
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 1
+		y = 6
+		relative_position_id = RKA_The_Army_to_Reclaim_a_Reich
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = RKA_expand_military_strength  }
+		completion_reward = {
+			add_tech_bonus = {
+			    bonus = 1
+			    uses = 2
+			    category = land_doctrine
+			}
+		}
+	}
+
+	#Increase Armoured Effectiveness
+	focus = {
+		id = RKA_increase_armoured_effectiveness
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -3
+		y = 7
+		relative_position_id = RKA_The_Army_to_Reclaim_a_Reich
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = RKA_research_armoured_groups  } prerequisite = { focus = RKA_construct_military_infastructure  }
+		completion_reward = {
+			custom_effect_tooltip = army_modifier_tt
+			add_to_variable = {
+			    var = ARW_RKA_army_armor_attack_factor
+			    value = 0.2
+			    tooltip =army_armor_attack_factor_tt
+			}
+			add_to_variable = {
+			    var = ARW_RKA_army_attack_speed_factor
+			    value = 0.15
+			    tooltip =army_attack_speed_factor_tt
+			}
+		}
+	}
+
+	#Expand The Logistics Department
+	focus = {
+		id = RKA_expand_the_logistics_department
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 5
+		y = 6
+		relative_position_id = RKA_The_Army_to_Reclaim_a_Reich
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = RKA_expand_military_strength  }
+		completion_reward = {
+			custom_effect_tooltip = army_modifier_tt
+			add_to_variable = {
+			    var = ARW_RKA_supply_combat_penalties_on_core_factor
+			    value = -0.35
+			    tooltip =supply_combat_penalties_on_core_factor_tt
+			}
+			add_to_variable = {
+			    var = ARW_RKA_army_org_factor
+			    value = 0.1
+			    tooltip =army_org_factor_tt
+			}
+			add_to_variable = {
+			    var = ARW_RKA_army_attack_speed_factor
+			    value = 0.05
+			    tooltip =army_attack_speed_factor_tt
+			}
+		}
+	}
+
 	
 	focus = {
 		id = RKA_The_Battle_With_Africa

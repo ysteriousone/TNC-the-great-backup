@@ -1,0 +1,18 @@
+defined_text = {
+    name = GetArmyType
+	text = {
+        trigger = {
+            has_completed_focus = RKA_reorganise_the_volunteer_force
+        }
+        localization_key = RKA_hibernianarmy_key
+    }
+	text = {
+        trigger = {
+            has_completed_focus = RKA_form_an_irish_army
+        }
+        localization_key = RKA_irisharmy_key
+    }
+	text = {
+        localization_key ="Army"
+    }
+}

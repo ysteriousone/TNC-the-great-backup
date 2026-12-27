@@ -1,0 +1,23 @@
+ARW_RKA_army_modifier = { #NATIONAL SPIRIT
+	enable = { always = yes }
+
+	icon = AFG_from_the_ashes
+
+	experience_gain_army_factor = ARW_RKA_experience_gain_army_factor
+	army_org_factor = ARW_RKA_army_org_factor
+	operative_slot = ARW_RKA_operative_slot
+	supply_combat_penalties_on_core_factor = ARW_RKA_supply_combat_penalties_on_core_factor
+	production_speed_supply_node_factor = ARW_RKA_production_speed_supply_node_factor
+	army_core_defence_factor = ARW_RKA_army_core_defence_factor
+	army_armor_defence_factor = ARW_RKA_army_armor_defence_factor
+	army_armor_attack_factor = ARW_RKA_army_armor_attack_factor
+	army_attack_speed_factor = ARW_RKA_army_attack_speed_factor
+	army_artillery_attack_factor = ARW_RKA_army_artillery_attack_factor
+	army_artillery_defence_factor = ARW_RKA_army_artillery_defence_factor
+	production_speed_anti_air_building_factor = ARW_RKA_production_speed_anti_air_building_factor
+	conscription_factor = ARW_RKA_conscription_factor
+	training_time_factor = ARW_RKA_training_time_factor
+	army_defence_factor = ARW_RKA_army_defence_factor
+	army_attack_factor = ARW_RKA_army_attack_factor
+	special_forces_cap = ARW_RKA_special_forces_cap
+}
