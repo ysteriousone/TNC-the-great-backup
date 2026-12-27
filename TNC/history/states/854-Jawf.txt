@@ -5,9 +5,9 @@ state={
 		2057 4974 5027 5099 7970 8101 10815 10901 13894 13897
 	}
 	history = {
-		owner = IRQ
-		add_core_of = IRQ
 		add_core_of = SAU
+		owner = SAU
+		add_core_of = IRQ
 	}
 	manpower=5000
 	state_category=pastoral
