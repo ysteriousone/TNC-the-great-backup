@@ -152,10 +152,10 @@
 		}
 	}
 	
-	focus = {
+focus = {
 		id = RKA_Rise_of_Evil
 		icon = GFX_focus_GER_realize_mittelafrika
-		x = -3
+		x = -7
 		y = 4
 
 		cost = 3
@@ -165,20 +165,20 @@
 		}
 
 		available = {
-    NOT = {
-	country_exists = SAF
-	 }
-	 always = no
+			NOT = {
+				country_exists = SAF
+			}
+			always = no
 		}
-		
-	mutually_exclusive = {
-	focus = RKA_Lighting_up_the_Dark_Continent
-	 }
-	mutually_exclusive = {
-	focus = RKA_Teufelslied
-	 }		
-	 
-	 bypass = {
+
+		mutually_exclusive = {
+			focus = RKA_Lighting_up_the_Dark_Continent
+		}
+		mutually_exclusive = {
+			focus = RKA_Teufelslied
+		}
+
+		bypass = {
 
 		}
 
@@ -186,20 +186,21 @@
 		continue_if_invalid = no
 		available_if_capitulated = no
 
-		
-    prerequisite = {
-	focus = RKA_Confrontation_at_Dar_es_Salam
-	 }
-		completion_reward = {
+		prerequisite = {
+			focus = RKA_Confrontation_at_Dar_es_Salam
+		}
 
+		completion_reward = {
+			add_political_power = 50
+			add_war_support = 0.05
 		}
 	}
-	
+
 	focus = {
 		id = RKA_Consolidate_Fuhrerprinzip
 		icon = GFX_focus_GER_realize_mittelafrika
-		x = -3
-		y = 5
+		x = 0
+		y = 1
 
 		cost = 3
 
@@ -208,10 +209,421 @@
 		}
 
 		available = {
-    NOT = {
-	country_exists = SAF
+
+		}
+
+		bypass = {
+
+		}
+	relative_position_id = RKA_Rise_of_Evil
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		prerequisite = {
+			focus = RKA_Rise_of_Evil
+		}
+
+		completion_reward = {
+			add_political_power = 75
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = RKA_Finalize_Heer_reforms
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -2
+		y = 1
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		prerequisite = {
+			focus = RKA_Consolidate_Fuhrerprinzip
+		}
+
+		completion_reward = {
+			army_experience = 25
+			add_doctrine_cost_reduction = {
+				name = RKA_Finalize_Heer_reforms
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+			}
+		}
+	}
+
+	focus = {
+		id = RKA_revitalize_militarism
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -3
+		y = 2
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		prerequisite = {
+			focus = RKA_Finalize_Heer_reforms
+		}
+
+		completion_reward = {
+			add_war_support = 0.2
+		}
+	}
+
+	focus = {
+		id = RKA_Selective_diversity
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -1
+		y = 2
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		prerequisite = {
+			focus = RKA_Finalize_Heer_reforms
+		}
+
+		completion_reward = {
+			add_war_support = 0.02
+		}
+	}
+
+	focus = {
+		id = RKA_Prussia_of_Africa
+		icon = GFX_focus_GER_prussian_legacy
+		x = -2
+		y = 3
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		prerequisite = {
+			focus = RKA_revitalize_militarism
+		}
+		prerequisite = {
+			focus = RKA_Selective_diversity
+		}
+
+		completion_reward = {
+			add_war_support = 0.02
+		}
+	}
+
+	focus = {
+		id = RKA_Open_up_to_Mosley
+		icon = GFX_focus_GER_prussian_legacy
+		x = -2
+		y = 4
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		prerequisite = {
+			focus = RKA_Prussia_of_Africa
+		}
+
+		completion_reward = {
+			add_war_support = 0.02
+		}
+	}
+
+	focus = {
+		id = RKA_Start_Afrikaaner_promises
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 2
+		y = 1
+		relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		prerequisite = {
+			focus = RKA_Consolidate_Fuhrerprinzip
+		}
+
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+			if = {
+				limit = { country_exists = BOT }
+				BOT = {
+					add_opinion_modifier = {
+						target = RKA
+						modifier = large_increase
+					}
+				}
+			}
+	BOT = {
+	add_manpower = 500
+	add_manpower = -5000
 	 }
-	 always = no
+		}
+	}
+
+	focus = {
+		id = RKA_Entrench_Apartheid
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 1
+		y = 2
+		relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		prerequisite = {
+			focus = RKA_Start_Afrikaaner_promises
+		}
+
+		completion_reward = {
+			BOT = {
+				add_ideas = {
+					SAF_history_of_segregation
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = RKA_Jim_Crow_but_worse
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 3
+		y = 2
+		relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		prerequisite = {
+			focus = RKA_Start_Afrikaaner_promises
+		}
+
+		completion_reward = {
+			add_stability = -0.05
+			add_war_support = 0.05
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = RKA_You_wont_be_free_and_youll_be_happy
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 2
+		y = 3
+		relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		prerequisite = {
+			focus = RKA_Entrench_Apartheid
+		}
+		prerequisite = {
+			focus = RKA_Jim_Crow_but_worse
+		}
+
+		completion_reward = {
+			add_stability = 0.10
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = RKA_Internal_Consolidation
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 2
+		y = 4
+		relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		prerequisite = {
+			focus = RKA_You_wont_be_free_and_youll_be_happy
+		}
+
+		completion_reward = {
+			add_political_power = 100
+			add_stability = 0.05
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = RKA_A_Curious_Crossroad
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 0
+		y = 5
+	relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
 		}		
 	 
 	 bypass = {
@@ -221,15 +633,700 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
-
-		
-    prerequisite = {
-	focus = RKA_Rise_of_Evil
+	prerequisite = {
+	focus = RKA_Internal_Consolidation
+	 }
+	 
+	prerequisite = {
+	focus = RKA_Open_up_to_Mosley
 	 }
 		completion_reward = {
 
 		}
 	}
+	
+	focus = {
+		id = RKA_The_Sanity_Holds
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = 2
+		y = 6
+	relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	always = no
+	 
+		}		
+	 
+	 bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	 
+	prerequisite = {
+	focus = RKA_A_Curious_Crossroad
+	 }
+		completion_reward = {
+
+		}
+	}
+	
+	focus = {
+		id = RKA_Synthesis_of_Hate
+		icon = GFX_goal_RKA_synthesis_of_hate
+		x = -3
+		y = 6
+	relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	has_government = ultranationalism
+	 
+		}		
+	 
+	 bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	 
+	prerequisite = {
+	focus = RKA_A_Curious_Crossroad
+	 }
+		completion_reward = {
+
+		}
+	}
+	
+	focus = {
+		id = RKA_Hate_Hate_Hate
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -3
+		y = 7
+	relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	 
+		}		
+	 
+	 bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	 
+	prerequisite = {
+	focus = RKA_Synthesis_of_Hate
+	 }
+		completion_reward = {
+
+		}
+	}
+	
+	focus = {
+		id = RKA_End_of_Everything
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -2
+		y = 8
+	relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	 
+		}		
+	 
+	 bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	 
+	prerequisite = {
+	focus = RKA_Hate_Hate_Hate
+	 }
+		completion_reward = {
+
+		}
+	}
+	
+	focus = {
+		id = RKA_Why_do_I_exist
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -4
+		y = 8
+	relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	 
+		}		
+	 
+	 bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	 
+	prerequisite = {
+	focus = RKA_Hate_Hate_Hate
+	 }
+		completion_reward = {
+
+		}
+	}
+	
+	focus = {
+		id = RKA_A_job_that_must_be_done
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -3
+		y = 9
+	relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	 
+		}		
+	 
+	 bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	 
+	prerequisite = {
+	focus = RKA_End_of_Everything
+	 }
+	prerequisite = {
+	focus = RKA_Why_do_I_exist
+	 }
+		completion_reward = {
+	every_state = {
+	add_core_of = RKA
+	 }
+	 
+	annex_country = {
+	target = BOT
+	transfer_troops =yes
+	 }
+
+		}
+	}
+	
+	focus = {
+		id = RKA_be_it_east
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -5
+		y = 10
+	relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	has_war = no
+	 
+		}		
+	 
+	 bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	 
+	prerequisite = {
+	focus = RKA_A_job_that_must_be_done
+	 }
+		completion_reward = {
+		
+	declare_war_on = {
+	target = CMR
+	type = annex_everything
+	 }
+	 
+	declare_war_on = {
+	target = FFR
+	type = annex_everything
+	  }
+	  
+	declare_war_on = {
+	target = LIB
+	type = annex_everything
+	 }
+
+		}
+	}
+	
+	focus = {
+		id = RKA_The_Stench_of_Humanity
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -5
+		y = 11
+	relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	has_war = no
+	 
+		}		
+	 
+	 bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	 
+	prerequisite = {
+	focus = RKA_A_job_that_must_be_done
+	 }
+		completion_reward = {
+		
+	start_border_war = {
+				change_state_after_war = yes
+			 	attacker = {
+			 		state = 772
+					num_provinces = 3
+			 		on_win = transfer_state = 539 transfer_state = 297 
+					on_lose = 
+			 	}	
+			 	defender = {
+			 		state = 539
+					num_provinces = 4
+				}
+			 }
+		
+
+
+		}
+	}
+	
+	focus = {
+		id = RKA_Or_West
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -1
+		y = 10
+	relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	has_war = no
+	 
+		}		
+	 
+	 bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	 
+	prerequisite = {
+	focus = RKA_A_job_that_must_be_done
+	 }
+		completion_reward = {
+		
+	declare_war_on = {
+	target = ENG
+	type = annex_everything
+	 }
+	 
+	declare_war_on = {
+	target = ETH
+	type = annex_everything
+	  }
+	  
+	declare_war_on = {
+	target = SOM
+	type = annex_everything
+	 }
+
+		}
+	}
+	
+	focus = {
+		id = RKA_Will_be_Cleansed
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -1
+		y = 11
+	relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	has_war = no
+	 
+		}		
+	 
+	 bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	 
+	prerequisite = {
+	focus = RKA_A_job_that_must_be_done
+	 }
+		completion_reward = {
+		
+	declare_war_on = {
+	target = IRQ
+	type = annex_everything
+	 }
+	 
+	declare_war_on = {
+	target = TUR
+	type = annex_everything
+	  }
+	  
+	declare_war_on = {
+	target = SAU
+	type = annex_everything
+	 }
+
+		}
+	}
+	
+	focus = {
+		id = RKA_Cleanup_on_Arabia
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -3
+		y = 12
+	relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	has_war = no
+	 
+		}		
+	 
+	 bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	 
+	prerequisite = {
+	focus = RKA_The_Stench_of_Humanity
+	 }
+	 
+	prerequisite = {
+	focus = RKA_Will_be_Cleansed
+	 }
+		completion_reward = {
+		
+	declare_war_on = {
+	target = YEM
+	type = annex_everything
+	 }
+	 
+	declare_war_on = {
+	target = OMA
+	type = annex_everything
+	  }
+	  
+	declare_war_on = {
+	target = PER
+	type = annex_everything
+	 }
+
+		}
+	}
+	
+	focus = {
+		id = RKA_End_Satanists
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -3
+		y = 13
+	relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	has_war = no
+	 
+		}		
+	 
+	 bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	 
+	prerequisite = {
+	focus = RKA_Cleanup_on_Arabia
+	 }
+	 
+		completion_reward = {
+	declare_war_on = {
+	target = TMS
+	type = annex_everything
+	 }
+	 
+	declare_war_on = {
+	target = BUK
+	type = annex_everything
+	 }
+	 
+	declare_war_on = {
+	target = KYR
+	type = annex_everything
+	 }
+	 
+	declare_war_on = {
+	target = KAZ
+	type = annex_everything
+	 }
+	 
+	declare_war_on = {
+	target = UZB
+	type = annex_everything
+	 }
+	 
+	declare_war_on = {
+	target = KKP
+	type = annex_everything
+	 }
+	 
+	declare_war_on = {
+	target = KHI
+	type = annex_everything
+	 }
+
+		}
+	}
+	
+	focus = {
+		id = RKA_End_for_Africa
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -3
+		y = 14
+	relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	has_war = no
+	 
+		}		
+	 
+	 bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	 
+	prerequisite = {
+	focus = RKA_End_Satanists
+	 }
+	 
+		completion_reward = {
+	declare_war_on = {
+	target = NFA
+	type = annex_everything
+	 }
+
+		}
+	}
+	
+	focus = {
+		id = RKA_End_for_the_World
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -3
+		y = 15
+	relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		cost = 7
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	has_war = no
+	 
+		}		
+	 
+	 bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	 
+	prerequisite = {
+	focus = RKA_End_for_Africa
+	 }
+	 
+		completion_reward = {
+	every_country = {
+	declare_war_on = {
+	target = RKA
+	type = annex_everything
+	 }
+ }
+		}
+	}
+	
+	focus = {
+		id = RKA_Peace
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -3
+		y = 16
+	relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	has_war = no
+	 
+		}		
+	 
+	 bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	 
+	prerequisite = {
+	focus = RKA_End_for_the_World
+	 }
+	 
+		completion_reward = {
+    every_state= {
+	add_manpower = -2147483648
+	 }
+ }
+		}
+		
+	focus = {
+		id = RKA_The_last_Five
+		icon = GFX_focus_GER_realize_mittelafrika
+		x = -3
+		y = 17
+	relative_position_id = RKA_Consolidate_Fuhrerprinzip
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+	has_war = no
+	 
+		}		
+	 
+	 bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+	 
+	prerequisite = {
+	focus = RKA_Peace
+	 }
+	 
+		completion_reward = {
+    random_owned_controlled_state= {
+	add_manpower = 5
+	 }
+ }
+		}
 	
 	focus = {
 		id = RKA_Lighting_up_the_Dark_Continent
@@ -290,6 +1387,7 @@
 		available = {
 	 has_government = neutrality
 		}
+		
 
 		bypass = {
 
@@ -335,6 +1433,7 @@
     prerequisite = {
 	focus = RKA_Lighting_up_the_Dark_Continent
 	 }
+
 		completion_reward = {
 		}
 	}
@@ -1730,7 +2829,7 @@ start_border_war = {
 	
 		focus = {
 		id = RKA_The_End_of_Time
-		icon = GFX_focus_GER_realize_mittelafrika
+		icon = GFX_goal_generic_hourglass_break
 		x = 8
 		y = 21
 
@@ -2694,7 +3793,7 @@ start_border_war = {
 
 		}
 	
-	focus = {
+focus = {
 		id = RKA_The_Army_to_Reclaim_a_Reich
 		icon = GFX_focus_GER_realize_mittelafrika
 		x = 43
@@ -2718,7 +3817,405 @@ start_border_war = {
 		continue_if_invalid = no
 		available_if_capitulated = no
 
-		
+		completion_reward = {
+			army_experience = 25
+			add_command_power = 20
+		}
+	}
+
+	#########################################
+	# LEFT BRANCH: PRUSSIAN / REICH REMNANTS
+	#########################################
+
+	focus = {
+		id = RKA_Old_Guard_Officer_Corps
+		icon = GFX_focus_ger_oppose_hitler
+		prerequisite = { focus = RKA_The_Army_to_Reclaim_a_Reich }
+		mutually_exclusive = { focus = RKA_Expand_the_Askari_Regiments }
+		x = 41
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			army_experience = 15
+			add_doctrine_cost_reduction = {
+				name = RKA_Old_Guard_Officer_Corps
+				cost_reduction = 0.5
+				uses = 2
+				category = land_doctrine
+			}
+		}
+	}
+
+	focus = {
+		id = RKA_Salvage_Exile_Panzers
+		icon = GFX_focus_generic_tank_production
+		prerequisite = { focus = RKA_Old_Guard_Officer_Corps }
+		x = 40
+		y = 2
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = RKA_Salvage_Exile_Panzers
+				bonus = 1.0
+				uses = 1
+				category = armor
+			}
+			add_equipment_to_stockpile = {
+				type = light_tank_chassis
+				amount = 150
+				producer = GER
+			}
+		}
+	}
+
+	focus = {
+		id = RKA_Motorized_Savannah_Corps
+		icon = GFX_goal_generic_army_motorized
+		prerequisite = { focus = RKA_Old_Guard_Officer_Corps }
+		x = 42
+		y = 2
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = RKA_Motorized_Savannah_Corps
+				bonus = 1.0
+				uses = 1
+				category = motorized_equipment
+			}
+			add_equipment_to_stockpile = {
+				type = motorized_equipment
+				amount = 300
+			}
+		}
+	}
+
+	focus = {
+		id = RKA_Krupp_in_the_Congo
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = RKA_Salvage_Exile_Panzers }
+		prerequisite = { focus = RKA_Motorized_Savannah_Corps }
+		x = 41
+		y = 3
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+	add_stability = -0.003
+	
+			538 = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = RKA_Tropical_Supply_Lines
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = { focus = RKA_The_Army_to_Reclaim_a_Reich }
+		x = 43
+		y = 3
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			# Good spot to swap in a custom jungle/desert attrition spirit later
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = RKA_Luftwaffe_Afrika_Detachment
+		icon = GFX_goal_generic_air_fighter2
+		prerequisite = { focus = RKA_Tropical_Supply_Lines }
+		x = 43
+		y = 4
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			air_experience = 25
+			add_tech_bonus = {
+				name = RKA_Luftwaffe_Afrika_Detachment
+				bonus = 1.0
+				uses = 1
+				category = light_fighter
+			}
+			add_tech_bonus = {
+				name = RKA_Luftwaffe_Afrika_Detachment
+				bonus = 1.0
+				uses = 1
+				category = cas_bomber
+			}
+		}
+	}
+
+	#########################################
+	# RIGHT BRANCH: ASKARI & MERCENARIES
+	#########################################
+
+	focus = {
+		id = RKA_Expand_the_Askari_Regiments
+		icon = GFX_goal_generic_allies_build_infantry
+		prerequisite = { focus = RKA_The_Army_to_Reclaim_a_Reich }
+		mutually_exclusive = { focus = RKA_Old_Guard_Officer_Corps }
+		x = 45
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			add_manpower = 75000
+			army_experience = 15
+		}
+	}
+
+	focus = {
+		id = RKA_Mass_Produce_Cheap_Rifles
+		icon = GFX_goal_generic_small_arms
+		prerequisite = { focus = RKA_Expand_the_Askari_Regiments }
+		x = 44
+		y = 2
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = RKA_Mass_Produce_Cheap_Rifles
+				bonus = 1.0
+				uses = 1
+				category = infantry_weapons
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 4000
+			}
+		}
+	}
+
+	focus = {
+		id = RKA_Hire_Soldiers_of_Fortune
+		icon = GFX_goal_generic_military_deal
+		prerequisite = { focus = RKA_Expand_the_Askari_Regiments }
+		x = 46
+		y = 2
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			add_manpower = 35000
+			add_command_power = 35
+			add_political_power = -50
+		1154 = {
+					create_unit = {
+						division = "name = \"SS Divisions\" division_template = \"SS Divisions\" start_experience_factor = 1"
+						owner = RKA
+						count = 2
+					
+					}					
+				}
+				
+	796 = {
+					create_unit = {
+						division = "name = \"SS Divisions\" division_template = \"SS Divisions\" start_experience_factor = 1"
+						owner = RKA
+						count = 2
+					
+					}					
+				}
+				
+			if = {
+				limit = { country_exists = NIC }
+				NIC = {
+					add_opinion_modifier = {
+						target = RKA
+						modifier = large_increase
+					}
+				}
+			}
+			# Good spot to unlock mercenary decisions or a division attack/org spirit
+		}
+	}
+
+	focus = {
+		id = RKA_Total_Colonial_Mobilization
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = { focus = RKA_Mass_Produce_Cheap_Rifles }
+		prerequisite = { focus = RKA_Hire_Soldiers_of_Fortune }
+		x = 45
+		y = 3
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			add_manpower = 120000
+			add_stability = -0.05
+			add_war_support = 0.05
+		}
+	}
+
+
+	focus = {
+		id = RKA_Ready_for_the_Homecoming
+		icon = GFX_goal_generic_anti_germany
+		prerequisite = {
+			focus = RKA_Krupp_in_the_Congo
+			focus = RKA_Total_Colonial_Mobilization
+		}
+		prerequisite = { focus = RKA_Luftwaffe_Afrika_Detachment }
+		x = 43
+		y = 5
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			army_experience = 50
+			add_war_support = 0.10
+			# Good spot for your final RKA military spirit or war goals/decisions
+		}
+	}
+	
+	focus = {
+		id = RKA_Germanized_Rebels
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = RKA_Ready_for_the_Homecoming }
+		x = 41
+		y = 6
+    available = {
+has_war_with = GER
+	controls_state = 58
+	  }
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+    58 = {
+					create_unit = {
+						division = "name = \"Mittelafrikan Loyalists\" division_template = \"SS Divisions\" start_experience_factor = 1"
+						owner = RKA
+						count = 2
+					
+					}					
+				}
+		}
+	}
+	
+	focus = {
+		id = RKA_War_Propagandas
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = RKA_Ready_for_the_Homecoming }
+		x = 45
+		y = 6
+    available = {
+has_war_with = GER
+	  }
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+		}
 
 		completion_reward = {
 		}

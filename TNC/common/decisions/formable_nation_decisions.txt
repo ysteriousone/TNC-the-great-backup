@@ -1,3 +1,81 @@
+formable_nations = {	
+	form_italy = {
+
+		icon = generic_form_nation
+
+		allowed = {
+			OR = {
+				original_tag = ITA
+				original_tag = LBV
+				original_tag = FIU
+				original_tag = TTS
+				original_tag = SME
+			}
+		}
+
+		available = {
+			is_subject = no
+		has_war = no
+		controls_state = 158
+		controls_state = 162
+		controls_state = 161
+		controls_state = 160
+		controls_state = 1151
+		controls_state = 1150
+		controls_state = 2
+		controls_state = 1101
+		controls_state = 1102
+		controls_state = 1100
+		controls_state = 1103
+		controls_state = 1104
+		controls_state = 115
+		controls_state = 1112
+		controls_state = 1111
+		controls_state = 156
+		controls_state = 117
+		controls_state = 849
+		controls_state = 1140
+		controls_state = 1141
+		controls_state = 157
+		controls_state = 1142
+		controls_state = 1143
+		controls_state = 852
+		controls_state = 736
+			
+		}
+complete_effect = {
+			set_cosmetic_tag = Italy_formable
+			every_state = {
+				limit = {
+					is_controlled_by = ROOT
+				}
+				add_core_of = ROOT
+			}
+			if = {
+				limit = { original_tag = SME }
+				country_event = { id = proxywin.4 }
+			}
+			if = {
+				limit = {
+					OR = {
+						original_tag = TTS
+						original_tag = LBV
+					}
+				}
+				country_event = { id = proxywin.2 }
+			}
+			if = {
+				limit = { original_tag = ITA }
+				country_event = { id = proxywin.3 }
+			}
+		}
+
+		ai_will_do = {
+			factor = 200
+		}
+	}
+	 }
+	
 form_scandinavia_category = {
 	
 	form_scandinavia = {

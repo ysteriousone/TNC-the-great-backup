@@ -462,7 +462,8 @@ country_event = {
 		    set_politics = {
 			ruling_party = neutrality
 			elections_allowed = no
-		}
+		 }
+			complete_national_focus = RKA_Lighting_up_the_Dark_Continent
 	
 
 }

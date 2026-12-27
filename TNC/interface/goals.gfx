@@ -7,6 +7,21 @@ spriteTypes = {
 	texturefile = "gfx/interface/goals/goal_continuous_air_production.dds"			
 	}	
 	
+	SpriteType = {
+	name = "GFX_generic_hourglass_break"
+	texturefile = "gfx/interface/goals/generic_hourglass_break.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_goal_generic_anti_germany"
+	texturefile = "gfx/interface/goals/generic_anti_germany.dds"			
+	}
+
+	SpriteType = {
+	name = "GFX_goal_RKA_synthesis_of_hate"
+	texturefile = "gfx/interface/goals/synthesis_of_hate.dds"			
+	}		
+	
 SpriteType = {
 	name = "GFX_RKA_The_NSDAP_itself"
 	texturefile = "gfx/interface/goals/The_NSDAP_itself.dds"			

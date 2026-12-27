@@ -1,0 +1,59 @@
+﻿division_template = {
+	name = "Legione del Carnaro"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Reparto Arditi"
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "1a Legione 'D'Annunzio'"
+		location = 6626
+		division_template = "Reparto Arditi"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.95
+	}
+	division = {
+		name = "2a Legione 'San Marco'"
+		location = 6626
+		division_template = "Legione del Carnaro"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "3a Legione 'Trieste'"
+		location = 6626
+		division_template = "Legione del Carnaro"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "4a Legione 'Istria'"
+		location = 6626
+		division_template = "Legione del Carnaro"
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.8
+	}
+}

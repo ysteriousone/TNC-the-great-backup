@@ -156,81 +156,94 @@ declare_war_on = {
 }
 
 
-# Italian Civil War
+#Italian Civil War
 country_event = {
 	id = proxy.4
 	title = proxy.4.t
 	desc = proxy.4.d
 	picture = GFX_report_event_spain_civil_war_soldiers
-    is_triggered_only = yes 
+	is_triggered_only = yes
 	fire_only_once = yes
 
-	option = { 
+	option = {
 		name = proxy.1.a
-    ITA = {
-	leave_faction = yes
+		ai_chance = {
+			factor = 100
+		}
+
+		ITA = {
+			leave_faction = yes
+			if = {
+				limit = { country_exists = TTS }
+				declare_war_on = { target = TTS type = annex_everything }
+			}
+			if = {
+				limit = { country_exists = SME }
+				declare_war_on = { target = SME type = annex_everything }
+			}
+			if = {
+				limit = { country_exists = LBV }
+				declare_war_on = { target = LBV type = annex_everything }
+			}
+			if = {
+				limit = { country_exists = FIU }
+				declare_war_on = { target = FIU type = annex_everything }
+			}
+		}
+
+		if = {
+			limit = { country_exists = TTS }
+			TTS = {
+				leave_faction = yes
+				if = {
+					limit = { country_exists = SME }
+					declare_war_on = { target = SME type = annex_everything }
+				}
+				if = {
+					limit = { country_exists = LBV }
+					declare_war_on = { target = LBV type = annex_everything }
+				}
+				if = {
+					limit = { country_exists = FIU }
+					declare_war_on = { target = FIU type = annex_everything }
+				}
+			}
+		}
+
+		if = {
+			limit = { country_exists = SME }
+			SME = {
+				leave_faction = yes
+				if = {
+					limit = { country_exists = LBV }
+					declare_war_on = { target = LBV type = annex_everything }
+				}
+				if = {
+					limit = { country_exists = FIU }
+					declare_war_on = { target = FIU type = annex_everything }
+				}
+			}
+		}
+
+		if = {
+			limit = { country_exists = LBV }
+			LBV = {
+				leave_faction = yes
+				if = {
+					limit = { country_exists = FIU }
+					declare_war_on = { target = FIU type = annex_everything }
+				}
+			}
+		}
+
+		if = {
+			limit = { country_exists = FIU }
+			FIU = {
+				leave_faction = yes
+			}
+		}
 	}
-	ITA = {
-	declare_war_on = {
-	target =  TTS
-	type = annex_everything 
-	}
-	declare_war_on = {
-	target = SME
-	type = annex_everything
-	}
-	declare_war_on  = {
-	target = LBV
-	type = annex_everything
-	}
-	
-	declare_war_on = {
-	target = FIU
-	 type = annex_everything
-	  }
-	
-	}
-	
-TTS = {
-	declare_war_on = {
-	target = SME
-	type = annex_everything
-	}
-	declare_war_on  = {
-	target = LBV
-	type = annex_everything
-	}
-	declare_war_on = {
-	target = FIU
-	type = annex_everything
-	}
-	
-	}
-	
-SME = {
-	declare_war_on  = {
-	target = LBV
-	type = annex_everything
-	}
-	declare_war_on = {
-	target = FIU
-	type = annex_everything
-	}
-	
-	}
-	
-LBV = {
-	declare_war_on = {
-	target = FIU
-	type = annex_everything
-	}
-	
-	}
- 
 }
-
- }
-
 # Desert War
 country_event = {
 	id = proxy.5
