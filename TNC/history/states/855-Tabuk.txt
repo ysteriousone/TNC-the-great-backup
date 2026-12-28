@@ -2,13 +2,11 @@ state={
 	id=855
 	name="STATE_855"
 	history = {
-		# Ma'an
-		victory_points = { 11976 1 }
 		owner = IRQ
 		add_core_of = SAU
 	}
 	provinces={
-		1033 2027 2095 8092 11976 12101 12455 13893
+		1033 2027 2095 5027 7970 8092 12101 12455 
 	}
 	manpower=500000
 	state_category = pastoral
