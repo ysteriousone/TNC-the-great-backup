@@ -7,8 +7,6 @@ state={
 	
 	history={
 		owner = RKK
-		victory_points = { 
-		}
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
