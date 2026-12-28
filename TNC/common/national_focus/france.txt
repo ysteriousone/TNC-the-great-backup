@@ -1285,6 +1285,63 @@
 		cost = 10
 		prerequisite = { focus = FRA_blood_on_the_danube  }
 	}
+	
+	focus = {
+		id = FRA_Human_Instrumentality
+		icon = GFX_goal_unknown
+		x = 37
+		y = 16
+		cost = 10
+		prerequisite = { focus = FRA_pablosthought  }
+	}
+	
+	focus = {
+		id = FRA_Ascension
+		icon = GFX_goal_unknown
+		x = 39
+		y = 16
+		cost = 10
+		prerequisite = { focus = FRA_pablosthought  }
+	}
+	
+	
+	focus = {
+		id = FRA_Unify_the_Artists
+		icon = GFX_goal_unknown
+		x = 38
+		y = 17
+		cost = 10
+		prerequisite = { focus = FRA_Human_Instrumentality  }
+		prerequisite = {focus = FRA_Ascension }
+	}
+	
+	focus = {
+		id = FRA_Komn_Susser_Todd
+		icon = GFX_goal_unknown
+		x = 38
+		y = 18
+		cost = 10
+		prerequisite = { focus = FRA_Unify_the_Artists  }
+	}
+	
+	
+	focus = {
+		id = FRA_End_of_Eurasia
+		icon = GFX_goal_unknown
+		x = 38
+		y = 19
+		cost = 10
+		prerequisite = { focus = FRA_Komn_Susser_Todd  }
+	}
+	
+	focus = {
+		id = FRA_The_Great_Impact
+		icon = GFX_goal_unknown
+		x = 38
+		y = 20
+		cost = 10
+		prerequisite = { focus = FRA_End_of_Eurasia  }
+	}
 
 	#The Unification of Italy, by us
 	focus = {
@@ -1334,26 +1391,6 @@
 		y = 18
 		cost = 10
 		prerequisite = { focus = FRA_a_meeting  }
-	}
-
-	#The Eurasian Frontier
-	focus = {
-		id = FRA_the_eurasian_frontier
-		icon = GFX_goal_unknown
-		x = 36
-		y = 17
-		cost = 10
-		prerequisite = { focus = FRA_pablosthought  }
-	}
-
-	#The New Art of Paintings
-	focus = {
-		id = FRA_the_new_art_of_paintings
-		icon = GFX_goal_unknown
-		x = 40
-		y = 17
-		cost = 10
-		prerequisite = { focus = FRA_pablosthought  }
 	}
 
 	#Developing of Army comparable to Napleon I
@@ -1438,25 +1475,6 @@
 		prerequisite = { focus = FRA_portugal  }
 	}
 
-	#Securing Serbia
-	focus = {
-		id = FRA_securing_serbia
-		icon = GFX_goal_unknown
-		x = 36
-		y = 18
-		cost = 10
-		prerequisite = { focus = FRA_the_eurasian_frontier  }
-	}
-
-	#Burn Down 'Modern Art Houses'
-	focus = {
-		id = FRA_burndownmodernarthouses
-		icon = GFX_goal_unknown
-		x = 40
-		y = 18
-		cost = 10
-		prerequisite = { focus = FRA_the_new_art_of_paintings  }
-	}
 
 	#Only A Few Years
 	focus = {
@@ -1518,15 +1536,7 @@
 		prerequisite = { focus = FRA_launching_the_invasion  }
 	}
 
-	#Shiskov's Idea on a lease
-	focus = {
-		id = FRA_shiskovsideaonalease
-		icon = GFX_goal_unknown
-		x = 38
-		y = 19
-		cost = 10
-		prerequisite = { focus = FRA_securing_serbia  focus = FRA_burndownmodernarthouses  }
-	}
+
 
 	#A War Incomy
 	focus = {
@@ -1598,15 +1608,6 @@
 		prerequisite = { focus = FRA_a_war_incomy  focus = FRA_becoming_a_example  }
 	}
 
-	#Germany's Downfall slowed
-	focus = {
-		id = FRA_germanysdownfallslowed
-		icon = GFX_goal_unknown
-		x = 38
-		y = 20
-		cost = 10
-		prerequisite = { focus = FRA_shiskovsideaonalease  }
-	}
 
 	#The Last Preparations
 	focus = {
@@ -1648,15 +1649,6 @@
 		prerequisite = { focus = FRA_seizing_fiume  }
 	}
 
-	#The Makhno Project
-	focus = {
-		id = FRA_the_makhno_project
-		icon = GFX_goal_unknown
-		x = 38
-		y = 21
-		cost = 10
-		prerequisite = { focus = FRA_germanysdownfallslowed  }
-	}
 
 	#The New France is here!
 	focus = {
@@ -1676,16 +1668,6 @@
 		y = 23
 		cost = 10
 		prerequisite = { focus = FRA_a_cold_war_is_here  focus = FRA_a_global_war_will_destroy_us  }
-	}
-
-	#The Albanian Frontier
-	focus = {
-		id = FRA_the_albanian_frontier
-		icon = GFX_goal_unknown
-		x = 38
-		y = 22
-		cost = 10
-		prerequisite = { focus = FRA_the_makhno_project  }
 	}
 
 	#Opération Neptune
@@ -1760,26 +1742,6 @@
 		mutually_exclusive = { focus = FRA_balkan_primitives  }
 	}
 
-	#Carol's Time Over
-	focus = {
-		id = FRA_carolstimeover
-		icon = GFX_goal_unknown
-		x = 36
-		y = 23
-		cost = 10
-		prerequisite = { focus = FRA_the_albanian_frontier  }
-	}
-
-	#Uranium from Chad
-	focus = {
-		id = FRA_uranium_from_chad
-		icon = GFX_goal_unknown
-		x = 40
-		y = 23
-		cost = 10
-		prerequisite = { focus = FRA_the_albanian_frontier  }
-	}
-
 	#Destroying the Evil of the World
 	focus = {
 		id = FRA_destroying_the_evil_of_the_world
@@ -1799,27 +1761,6 @@
 		cost = 10
 		prerequisite = { focus = FRA_securing_italy  }
 	}
-
-	#Burgundy will be ours again!
-	focus = {
-		id = FRA_burgundywillbeoursagain
-		icon = GFX_goal_unknown
-		x = 36
-		y = 24
-		cost = 10
-		prerequisite = { focus = FRA_carolstimeover  }
-	}
-
-	#Seizing Libya
-	focus = {
-		id = FRA_seizing_libya
-		icon = GFX_goal_unknown
-		x = 40
-		y = 24
-		cost = 10
-		prerequisite = { focus = FRA_uranium_from_chad  }
-	}
-
 	#Unifying Europe
 	focus = {
 		id = FRA_unifying_europe
@@ -1868,16 +1809,6 @@
 		y = 26
 		cost = 10
 		prerequisite = { focus = FRA_balkan_primitives  } prerequisite = { focus = FRA_defeatedbutalwaysfighting  }
-	}
-
-	#Test in the Desert
-	focus = {
-		id = FRA_test_in_the_desert
-		icon = GFX_goal_unknown
-		x = 38
-		y = 25
-		cost = 10
-		prerequisite = { focus = FRA_burgundywillbeoursagain  focus = FRA_seizing_libya  }
 	}
 
 	#Intergrating Europe
@@ -2018,16 +1949,6 @@
 		y = 27
 		cost = 10
 		prerequisite = { focus = FRA_uranium_from_libya_and_chad  focus = FRA_kidnap_german_scientists  }
-	}
-
-	#The Germans will be destory if they first first!
-	focus = {
-		id = FRA_thegermanswillbedestoryiftheyfirstfirst
-		icon = GFX_goal_unknown
-		x = 38
-		y = 26
-		cost = 10
-		prerequisite = { focus = FRA_test_in_the_desert  }
 	}
 
 	#The Planes of God and his Free Will

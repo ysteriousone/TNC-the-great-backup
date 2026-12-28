@@ -24,6 +24,19 @@ music = {
 }
 
 music = {
+	song = "Red Sex"
+	
+	chance = {
+		modifier = {
+			factor = 10
+		RKA = {
+		has_government = Ultranationalism
+		 }
+		}		
+	}	
+}
+
+music = {
 	song = "The_Battle_Has_Begun"
 	
 	chance = {

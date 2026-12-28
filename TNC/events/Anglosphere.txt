@@ -6,8 +6,30 @@ add_namespace = eng
 add_namespace = eng_policies
 add_namespace = eng_domestic
 add_namespace = eng_kiy
+add_namespace = eng_foreign
 
 
+
+# Hitler wants to join
+country_event = {
+	id = eng_foreign.1
+	title = eng_foreign.1.t
+	desc = eng_foreign.1.d
+	picture = GFX_report_event_spain_civil_war_soldiers
+
+	fire_only_once = yes
+    is_triggered_only = yes 
+	option = { # Let him in
+		name = eng_foreign.1.a  
+    ENG = {
+	add_to_faction = RKA
+	add_political_power = 1000
+	 }
+
+}
+
+
+}
 
 
 

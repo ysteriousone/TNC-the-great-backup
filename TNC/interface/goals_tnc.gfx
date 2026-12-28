@@ -1,0 +1,165 @@
+spriteTypes = {	
+
+	#### Generic continuous goal icons
+
+	SpriteType = {
+	name = "GFX_goal_continuous_air_production"
+	texturefile = "gfx/interface/goals/goal_continuous_air_production.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_generic_hourglass_break"
+	texturefile = "gfx/interface/goals/generic_hourglass_break.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_goal_generic_anti_germany"
+	texturefile = "gfx/interface/goals/generic_anti_germany.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_goal_generic_free_africa"
+	texturefile = "gfx/interface/goals/generic_free_africa.dds"			
+	}
+
+	SpriteType = {
+	name = "GFX_goal_RKA_synthesis_of_hate"
+	texturefile = "gfx/interface/goals/synthesis_of_hate.dds"			
+	}		
+	
+SpriteType = {
+	name = "GFX_RKA_The_NSDAP_itself"
+	texturefile = "gfx/interface/goals/The_NSDAP_itself.dds"			
+	}
+	
+SpriteType = {
+	name = "GFX_RKA_all_sons_of_the_reich"
+	texturefile = "gfx/interface/goals/all_sons_of_reich.dds"			
+	}
+	
+SpriteType = {
+	name = "GFX_RKA_Teufelslied"
+	texturefile = "gfx/interface/goals/teufelslied.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_GER_deny_SS"
+	texturefile = "gfx/interface/goals/Deny_SS.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_God_Help_the_King"
+	texturefile = "gfx/interface/goals/God_Help_the_King.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_Kings_Party"
+	texturefile = "gfx/interface/goals/kings_party.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_Long_Quiet"
+	texturefile = "gfx/interface/goals/The_Long_Quiet.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_Goodbye_Bertie"
+	texturefile = "gfx/interface/goals/goodbye_bertie.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_BUF_Goons"
+	texturefile = "gfx/interface/goals/BUF_Goons.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_TMS_Ave_Cain"
+	texturefile = "gfx/interface/goals/ave_cain.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_TMS_path_of_revenge"
+	texturefile = "gfx/interface/goals/path_of_revenge.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_Going_Mad"
+	texturefile = "gfx/interface/goals/Going_Mad.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_RKA_Marking_our_Enemies"
+	texturefile = "gfx/interface/goals/Marking_our_Enemies.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_RKA_Ridicule_the_French_Situation"
+	texturefile = "gfx/interface/goals/Ridicule_the_French_Situation.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_RKA_The_One_Exception"
+	texturefile = "gfx/interface/goals/The_ONE_Exception.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_RKA_homefront"
+	texturefile = "gfx/interface/goals/homefront.dds"			
+	}
+	
+    SpriteType = {
+	name = "GFX_RKA_War_with_Africa"
+	texturefile = "gfx/interface/goals/war_with_Africa.dds"			
+	}
+	
+    SpriteType = {
+	name = "GFX_RKA_send_a_complaint"
+	texturefile = "gfx/interface/goals/send_a_complaint.dds"			
+	}
+	
+   SpriteType = {
+	name = "GFX_RKA_Is_a_nightmare"
+	texturefile = "gfx/interface/goals/nightmare.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_RKA_Hotline_Berlin"
+	texturefile = "gfx/interface/goals/Hotline_Berlin.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_RKA_Court_Sokoto"
+	texturefile = "gfx/interface/goals/court_sokoto.dds"			
+	}
+
+	SpriteType = {
+	name = "GFX_RKA_Work_with_Huttig"
+	texturefile = "gfx/interface/goals/Work_with_Huttig.dds"			
+	}
+	
+SpriteType = {
+	name = "GFX_Endsieg"
+	texturefile = "gfx/interface/goals/Endsieg.dds"			
+	}
+SpriteType = {
+	name = "GFX_Deny_SS"
+	texturefile = "gfx/interface/goals/Deny_SS.dds"			
+	}
+	
+	
+	SpriteType = {
+		name = "GFX_focus_JAP_an_integrated_union"
+		texturefile = "gfx/interface/goals/focus_JAP_an_integrated_union.png"
+	}
+
+
+
+	################
+	##PLACEHOLDER###
+	################
+	SpriteType = {
+		name = "GFX_focus_PLACEHOLDER"
+		texturefile = "gfx/interface/goals/focus_PLACEHOLDER.dds"
+	}
+	
+}

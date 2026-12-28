@@ -1,0 +1,13 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			every_country = {
+				set_rule = {
+					can_leave_faction = no
+					can_join_factions = no 
+					can_create_factions = no 
+				}
+			}
+		}
+	}
+}

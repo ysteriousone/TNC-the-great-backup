@@ -1,0 +1,69 @@
+﻿###########################
+# iran Events
+###########################
+
+add_namespace = iran
+
+# Kurdistan Larps
+country_event = {
+	id = iran.1
+	title = iran.1.t
+	desc = iran.1.d
+	picture = GFX_report_event_spain_civil_war_soldiers
+
+	fire_only_once = yes
+    is_triggered_only = yes 
+	option = { # Alan we are so cooked
+		name = iran.1.a  
+    420 = {
+	set_demilitarized_zone = yes
+	 }
+	 
+    1000 = {
+	set_demilitarized_zone = yes
+	 }
+	 
+    419 = {
+	set_demilitarized_zone = yes
+	 }
+	 
+    1001 = {
+	set_demilitarized_zone = yes
+	 }
+	 
+	PER = {
+	country_event = {
+	id = iran.2
+	days = 30
+	 }
+	  }
+
+
+}
+
+
+}
+
+# Persia withdraws from Germany
+country_event = {
+	id = iran.2
+	title = iran.2.t
+	desc = iran.2.d
+	picture = GFX_report_event_spain_civil_war_soldiers
+
+	fire_only_once = yes
+    is_triggered_only = yes 
+	option = { # Alan we are so cooked 2
+		name = iran.2.a  
+		
+	PER = { 
+	leave_faction = yes
+	 }
+
+
+}
+
+
+}
+
+

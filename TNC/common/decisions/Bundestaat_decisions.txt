@@ -67,5 +67,47 @@ complete_effect = {
 			base = 1
 		}
 	}
+	
+Core_Egypt = {
+		icon = generic_industry
+		cost = 0
+		fire_only_once = yes
+
+		visible = {
+			has_completed_focus = RKA_Proclaim_the_Bundestaat
+		}
+
+		available = {
+			has_completed_focus = RKA_Proclaim_the_Bundestaat
+			controls_state = 446
+			controls_state = 447
+			controls_state = 452
+			controls_state = 456
+			controls_state = 457
+			controls_state = 552
+			controls_state = 549
+			controls_state = 551
+			NOT = {
+				country_exists = EGY
+				country_exists = SUD
+			}
+		}
+
+		complete_effect = {
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = EGY
+						is_core_of = SUD
+					}
+				}
+				add_core_of = RKA
+			}
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
 
 }

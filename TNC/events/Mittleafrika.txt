@@ -1,7 +1,23 @@
 add_namespace = rka
 add_namespace = hitler
 add_namespace = rka_saf
+add_namespace = goring
 
+
+
+# Goring realizes he might not be peak
+country_event = {
+	id = goring.1
+	title = goring.1.t
+	desc = goring.1.d
+	picture = GFX_report_event_spain_civil_war_soldiers
+
+	fire_only_once = yes
+	is_triggered_only = yes 
+	option = { # Wow
+		name = goring.1.a  
+	}
+}
 # I see a red door and I want it painted black
 country_event = {
 	id = rka_saf.1
@@ -10,22 +26,20 @@ country_event = {
 	picture = GFX_report_event_spain_civil_war_soldiers
 
 	fire_only_once = yes
-    is_triggered_only = yes 
+	is_triggered_only = yes 
 	option = { # HOLY TNO BROO
 		name = rka_saf.1.a  
-	hidden_effect = {
- BOT = {
- country_event = {
- id = proxy.8
- days = 4 
+		hidden_effect = {
+			BOT = {
+				country_event = {
+					id = proxy.8
+					days = 4 
+				}
+			}
+			play_song = "Paint it Black"
+		}
+	}
 }
-play_song = "Paint it Black"
-}
- }
-
-}
-
-  }
   
 # Deal with SS
 country_event = {
@@ -35,48 +49,38 @@ country_event = {
 	picture = GFX_report_event_spain_civil_war_soldiers
 
 	fire_only_once = yes
-    is_triggered_only = yes 
+	is_triggered_only = yes 
 	option = { #An Agreement is reached
 		name = rka.1.a  
-	add_manpower = 50000
-	 
-add_popularity = {
-				ideology = burgundian_ideas
-				popularity = 0.09
-			}
-			
-add_popularity = {
-				ideology = fascism
-				popularity = 0.04
-			}
-			
-	
-	 
+		add_manpower = 50000
+		add_popularity = {
+			ideology = burgundian_ideas
+			popularity = 0.09
+		}
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.04
+		}
+	}
 
-}
-
-option = { # No more influence
+	option = { # No more influence
 		name = rka.1.b  
-	 
-	add_popularity = {
-				ideology = neutrality
-				popularity = 0.09
-			}
-			
-add_popularity = {
-				ideology = democratic
-				popularity = 0.02
-			}
-			
-add_popularity = {
-				ideology = fascism
-				popularity = 0.04
-			}
-
+		add_popularity = {
+			ideology = neutrality
+			popularity = 0.09
+		}
+		add_popularity = {
+			ideology = democratic
+			popularity = 0.02
+		}
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.04
+		}
+	}
 }
- }
  
- # How to civillize Angola-Mozambique
+# How to civillize Angola-Mozambique
 country_event = {
 	id = hitler.3
 	title = hitler.3.t
@@ -84,81 +88,72 @@ country_event = {
 	picture = GFX_report_event_spain_civil_war_soldiers
 
 	fire_only_once = yes
-    is_triggered_only = yes 
+	is_triggered_only = yes 
 	option = { # The usual technique
 		name = hitler.3.a  
- every_state = {
- limit = {
- is_core_of = ANG
-  }
-  add_core_of = RKA
-  remove_core_of = ANG
-  add_manpower = -60000
-   }
-   
-  every_state = {
- limit = {
- is_core_of = MZB
-  }
-  add_core_of = RKA
-  remove_core_of = MZB
-  add_manpower = -60003
-   }
-	 
-add_popularity = {
-				ideology = burgundian_ideas
-				popularity = 0.09
+		every_state = {
+			limit = {
+				is_core_of = ANG
 			}
-			
-add_popularity = {
-				ideology = fascism
-				popularity = 0.09
+			add_core_of = RKA
+			remove_core_of = ANG
+			add_manpower = -60000
+		}
+		every_state = {
+			limit = {
+				is_core_of = MZB
 			}
-	 
+			add_core_of = RKA
+			remove_core_of = MZB
+			add_manpower = -60003
+		}
+		add_popularity = {
+			ideology = burgundian_ideas
+			popularity = 0.09
+		}
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.09
+		}
+	}
 
-}
-
-option = { # Take it slow
+	option = { # Take it slow
 		name = hitler.3.b  
- every_state = {
- limit = {
- is_core_of = MZB
-  }
-  add_core_of = RKA
-   }
-	 
-	add_popularity = {
-				ideology = democratic
-				popularity = 0.09
+		every_state = {
+			limit = {
+				is_core_of = MZB
 			}
+			add_core_of = RKA
+		}
+		add_popularity = {
+			ideology = democratic
+			popularity = 0.09
+		}
+	}
 
-}
-
-option = { # The old ways
+	option = { # The old ways
 		name = hitler.3.c  
-	 every_state = {
- limit = {
- is_core_of = ANG
-  }
-	add_manpower = -5000
-	add_manpower = 60000
-	 }
-	 every_state = {
- limit = {
- is_core_of = MZB
-  }
-	add_manpower = -5000
-	add_manpower = 60000
-	 }
-	add_popularity = {
-				ideology = neutrality
-				popularity = 0.09
+		every_state = {
+			limit = {
+				is_core_of = ANG
 			}
+			add_manpower = -5000
+			add_manpower = 60000
+		}
+		every_state = {
+			limit = {
+				is_core_of = MZB
+			}
+			add_manpower = -5000
+			add_manpower = 60000
+		}
+		add_popularity = {
+			ideology = neutrality
+			popularity = 0.09
+		}
+	}
 }
 
-  }
-
-  
 # How to civillize Tanzania
 country_event = {
 	id = hitler.1
@@ -167,66 +162,59 @@ country_event = {
 	picture = GFX_report_event_spain_civil_war_soldiers
 
 	fire_only_once = yes
-    is_triggered_only = yes 
+	is_triggered_only = yes 
 	option = { # The usual technique
 		name = hitler.1.a  
- every_state = {
- limit = {
- is_core_of = TZN
-  }
-  add_core_of = RKA
-  remove_core_of = TZN
-  add_manpower = -6000000
-   }
-	 
-add_popularity = {
-				ideology = burgundian_ideas
-				popularity = 0.09
+		every_state = {
+			limit = {
+				is_core_of = TZN
 			}
-			
-add_popularity = {
-				ideology = fascism
-				popularity = 0.09
-			}
-	 
+			add_core_of = RKA
+			remove_core_of = TZN
+			add_manpower = -6000000
+		}
+		add_popularity = {
+			ideology = burgundian_ideas
+			popularity = 0.09
+		}
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.09
+		}
+	}
 
-}
-
-option = { # Take it slow
+	option = { # Take it slow
 		name = hitler.1.b  
- every_state = {
- limit = {
- is_core_of = TZN
-  }
-  add_core_of = RKA
-   }
-	 
-	add_popularity = {
-				ideology = democratic
-				popularity = 0.09
+		every_state = {
+			limit = {
+				is_core_of = TZN
 			}
+			add_core_of = RKA
+		}
+		add_popularity = {
+			ideology = democratic
+			popularity = 0.09
+		}
+	}
 
-}
-
-option = { # The old ways
+	option = { # The old ways
 		name = hitler.1.c  
-	 every_state = {
- limit = {
- is_core_of = TZN
-  }
-	add_manpower = -500000
-	add_manpower = 60000
-	 }
-	540 = {
-	add_manpower = 5000000
-	 }
-	add_popularity = {
-				ideology = neutrality
-				popularity = 0.09
+		every_state = {
+			limit = {
+				is_core_of = TZN
 			}
+			add_manpower = -500000
+			add_manpower = 60000
+		}
+		540 = {
+			add_manpower = 5000000
+		}
+		add_popularity = {
+			ideology = neutrality
+			popularity = 0.09
+		}
+	}
 }
-
-  }
   
 # Petain B.E.T war
 country_event = {
@@ -236,58 +224,53 @@ country_event = {
 	picture = GFX_report_event_spain_civil_war_soldiers
 
 	fire_only_once = yes
-    is_triggered_only = yes 
+	is_triggered_only = yes 
 	option = { # Win the War
 		name = hitler.2.a  
-	RKA = {
-	transfer_state = 775
-	 }
+		RKA = {
+			transfer_state = 775
+		}
 		add_popularity = {
-				ideology = fascism
-				popularity = 0.09
-			}
-	country_event = {
-	id = hitler.4
-	days = 1
-	 }
-
-}
+			ideology = fascism
+			popularity = 0.09
+		}
+		country_event = {
+			id = hitler.4
+			days = 1
+		}
+	}
 
 	option = { # Lose the War
 		name = hitler.2.b  
-	NFA = {
-	transfer_state = 774
-	 }
+		NFA = {
+			transfer_state = 774
+		}
 		add_popularity = {
-				ideology = fascism
-				popularity = -0.09
-			}
-	country_event = {
-	id = hitler.3
-	days = 1
-	 }
-
+			ideology = fascism
+			popularity = -0.09
+		}
+		country_event = {
+			id = hitler.6
+			days = 1
+		}
+	}
 }
-
-  }
   
-     # French Victory
+# French Victory
 country_event = {
-	id = hitler.3
-	title = hitler.3.t
-	desc = hitler.3.d
+	id = hitler.6
+	title = hitler.6.t
+	desc = hitler.6.d
 	picture = GFX_report_event_spain_civil_war_soldiers
 
 	fire_only_once = yes
-    is_triggered_only = yes 
+	is_triggered_only = yes 
 	option = { #Baguette
-		name = hitler.3.a  
-
+		name = hitler.6.a  
+	}
 }
-
-  }
   
-     # German Victory
+# German Victory
 country_event = {
 	id = hitler.4
 	title = hitler.4.t
@@ -295,15 +278,13 @@ country_event = {
 	picture = GFX_report_event_spain_civil_war_soldiers
 
 	fire_only_once = yes
-    is_triggered_only = yes 
+	is_triggered_only = yes 
 	option = { #Bavaria
 		name = hitler.4.a  
-
+	}
 }
-
-  }
   
-      # Herobrine sighting
+# Herobrine sighting
 country_event = {
 	id = hitler.5
 	title = hitler.5.t
@@ -311,18 +292,15 @@ country_event = {
 	picture = GFX_news_herobrine
 
 	fire_only_once = yes
-    is_triggered_only = yes 
+	is_triggered_only = yes 
 	option = { #Wowow Creepypasta
 		name = hitler.5.a  
-		
-	news_event = {
-	id = misc.1
-	days = 10
-	 }
-
+		news_event = {
+			id = misc.1
+			days = 10
+		}
+	}
 }
-
-  }
  
 # The Collapse - SAW loss version
 country_event = {
@@ -332,83 +310,75 @@ country_event = {
 	picture = GFX_report_event_spain_civil_war_soldiers
 
 	fire_only_once = yes
-    is_triggered_only = yes 
+	is_triggered_only = yes 
 	option = { # HOLY TNO BROO
 		name = rka_saf.2.a  
-	hidden_effect = {
-   release = ISR
-   release = KAT
-   release = BRD
-   release = RWA
-   release = RCG
-   release = CHA
-   release = CAR
-   release = CAB
-   ANG = {
-   transfer_state = 891
-   transfer_state = 892
-    }
-  MPL = {
-  transfer_state = 1158
-   }
-  FRI = {
-  transfer_state = 1154
-   }
-  GHO = {
-  transfer_state = 770
-   }
-   STR = {
-   transfer_state = 1156
-    }
- ENG = {
- transfer_state = 548
-  }
-  
- SIM = {
- transfer_state = 890
- transfer_state = 718
-  }
- 
-   CAB = {
-   transfer_state = 1157
-   transfer_state = 540
-    }
-  MAD = {
-  release = ISR
-  transfer_state = 1147
-   }
-  COG = {
-  transfer_state = 888
-  transfer_state = 295
-   }
-   RCG = {
-   transfer_state = 538
-    }
- ZAM = {
- transfer_state = 771
-  }
-  BAR = {
-  transfer_state = 981
-   }
-  ZZZ = {
-  transfer_state = 543
-   }
-  TZN = {
-  transfer_state = 546
-   }
-   
-  CMR = {
-  transfer_state = 1155
-   }
-  
- }
-
+		hidden_effect = {
+			release = ISR
+			release = KAT
+			release = BRD
+			release = RWA
+			release = RCG
+			release = CHA
+			release = CAR
+			release = CAB
+			ANG = {
+				transfer_state = 891
+				transfer_state = 892
+			}
+			MPL = {
+				transfer_state = 1158
+			}
+			FRI = {
+				transfer_state = 1154
+			}
+			GHO = {
+				transfer_state = 770
+			}
+			STR = {
+				transfer_state = 1156
+			}
+			ENG = {
+				transfer_state = 548
+			}
+			SIM = {
+				transfer_state = 890
+				transfer_state = 718
+			}
+			CAB = {
+				transfer_state = 1157
+				transfer_state = 540
+			}
+			MAD = {
+				transfer_state = 1147
+			}
+			COG = {
+				transfer_state = 888
+				transfer_state = 295
+			}
+			RCG = {
+				transfer_state = 538
+			}
+			ZAM = {
+				transfer_state = 771
+			}
+			BAR = {
+				transfer_state = 981
+			}
+			ZZZ = {
+				transfer_state = 543
+			}
+			TZN = {
+				transfer_state = 546
+			}
+			CMR = {
+				transfer_state = 1155
+			}
+		}
+	}
 }
-
-  }
   
-  
-  # Sokoto gets deals with Germany
+# Sokoto gets deals with Germany
 country_event = {
 	id = rka.2
 	title = rka.2.t
@@ -416,32 +386,26 @@ country_event = {
 	picture = GFX_report_event_spain_civil_war_soldiers
 
 	fire_only_once = yes
-    is_triggered_only = yes 
+	is_triggered_only = yes 
 	option = { 
 		name = rka.2.a  
-		
-	SOK = {
-	add_manpower = 6000
-	 }
-	RKA = {
-	add_manpower = -6000
-	 }
-	 902 = {
-					create_unit = {
-						division = "name = \"German Volunteers\" division_template = \"Elite Infantry\" start_experience_factor = 1"
-						owner = SOK
-						count = 5
-					
-					}					
-				}
-	
-
+		SOK = {
+			add_manpower = 6000
+		}
+		RKA = {
+			add_manpower = -6000
+		}
+		902 = {
+			create_unit = {
+				division = "name = \"German Volunteers\" division_template = \"Elite Infantry\" start_experience_factor = 1"
+				owner = SOK
+				count = 5
+			}					
+		}
+	}
 }
-
-  }
   
-  
-   # Dar Es Salam confrontation
+# Dar Es Salam confrontation
 country_event = {
 	id = rka.3
 	title = rka.3.t
@@ -449,38 +413,31 @@ country_event = {
 	picture = GFX_report_event_spain_civil_war_soldiers
 
 	fire_only_once = yes
-    is_triggered_only = yes 
+	is_triggered_only = yes 
 	option = { #Shock Troopers hold the line
 		name = rka.3.a  
 		complete_national_focus = RKA_Rise_of_Evil
-	
-
-}
+	}
 
 	option = { #Goring makes his move
 		name = rka.3.b
-		    set_politics = {
+		set_politics = {
 			ruling_party = neutrality
 			elections_allowed = no
-		 }
-			complete_national_focus = RKA_Lighting_up_the_Dark_Continent
-	
-
-}
+		}
+		complete_national_focus = RKA_Lighting_up_the_Dark_Continent
+	}
 
 	option = { #SS wins the battle
 		name = rka.3.c
-		    set_politics = {
+		set_politics = {
 			ruling_party = burgundian_ideas
 			elections_allowed = no
 		}
-	
-
+	}
 }
-
-  }
   
-  # Dealing with Rebels
+# Dealing with Rebels
 country_event = {
 	id = rka.4
 	title = rka.4.t
@@ -488,21 +445,17 @@ country_event = {
 	picture = GFX_report_event_spain_civil_war_soldiers
 
 	fire_only_once = yes
-    is_triggered_only = yes 
+	is_triggered_only = yes 
 	option = { # Support Moderates
 		name = rka.4.a  
-
-}
+	}
 
 	option = { # Rat them out ( starts rebellions )
-		name = hitler.2.b  
-	
-
+		name = rka.4.b  
+	}
 }
-
-  }
   
-   # Transfer of power
+# Transfer of power
 country_event = {
 	id = rka.5
 	title = rka.5.t
@@ -510,20 +463,17 @@ country_event = {
 	picture = GFX_report_event_spain_civil_war_soldiers
 
 	fire_only_once = yes
-    is_triggered_only = yes 
+	is_triggered_only = yes 
 	option = { # Bundestaat Wholesome
 		name = rka.5.a  
-		
-	set_politics = {
+		set_politics = {
 			ruling_party = democratic
 			elections_allowed = no
 		}	
-
+	}
 }
-
-  }
   
-   # Coalition against Goring
+# Coalition against Goring
 country_event = {
 	id = rka.6
 	title = rka.6.t
@@ -531,30 +481,23 @@ country_event = {
 	picture = GFX_report_event_spain_civil_war_soldiers
 
 	fire_only_once = yes
-    is_triggered_only = yes 
+	is_triggered_only = yes 
 	option = { #END RACISM!
 		name = rka.6.a  
-		
-			set_autonomy = {
-		target = BOT
-		autonomous_state = autonomy_free
+		set_autonomy = {
+			target = BOT
+			autonomous_state = autonomy_free
+		}
+		MAD = {
+			transfer_state = 543
+		}
+		BOT = {
+			declare_war_on = {
+				target = RKA
+				type = annex_everything
+			}
+			create_faction = "Pro-Apartheid Front"
+			add_to_faction = MAD
+		}
 	}
-
-  MAD = {
-  transfer_state = 543
-   }
-	
- BOT = {
- declare_war_on = {
- target = RKA
- type = annex_everything
-  }
- create_faction = "Pro-Apartheid Front"
- add_to_faction = MAD
-   }
-
 }
-
-  }
-  
-  
