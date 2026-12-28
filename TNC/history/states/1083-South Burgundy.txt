@@ -4,6 +4,9 @@ state={
 	state_category = city
 	history={
 		owner = RKB
+		victory_points = {
+			3652 5 
+		}
 		buildings = {
 			infrastructure = 4
 			industrial_complex = 2
@@ -23,4 +26,4 @@ state={
 	manpower=10000
 	buildings_max_level_factor=1
 	local_supplies=0
-}
+

@@ -8,6 +8,9 @@ state = {
 		owner = IRQ
 		add_core_of = SAU
 
+		victory_points = {
+			12758 2 
+		}
 		
 		buildings = {
 			infrastructure = 2
@@ -16,7 +19,7 @@ state = {
 	}
 
 	provinces = {
-		2033 4981 7934 10835
+		2033 4981 5099 7934 10748 10835 12758 
 	}
 	
 	buildings_max_level_factor = 1.000

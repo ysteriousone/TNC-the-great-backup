@@ -1,7 +1,6 @@
 state={
 	id=1152
 	name="STATE_1152"
-	state_category = rural
 	provinces={
 		4459 10361 10878 
 	}

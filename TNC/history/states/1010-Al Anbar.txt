@@ -9,13 +9,15 @@ state = {
 	}
 
 	history = {
-		add_core_of = SAU
-		owner = SAU
+		owner = IRQ
 		add_core_of = IRQ
+		victory_points = {
+			12413 1 # Rumadiyah
+		}
 	}
 
 	provinces = {
-		1631 4440 4951 
+		1631 4951 12413 
 	}
 	
 	buildings_max_level_factor = 1.000

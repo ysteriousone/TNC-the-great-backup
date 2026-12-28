@@ -6,9 +6,8 @@ state = {
 	state_category = wasteland
 
 	history = {
-		add_core_of = SAU
 
-		owner = SAU
+		owner = IRQ
 		add_core_of = IRQ
 
 		victory_points = {
